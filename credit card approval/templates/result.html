@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <div class="result-card">
+
+        {% if prediction == "Approved" %}
+
+            <div class="status approved">
+                ✅ APPROVED
+            </div>
+
+            <p class="message">
+                Congratulations! Your credit card application is likely to be approved.
+            </p>
+
+        {% else %}
+
+            <div class="status rejected">
+                ❌ REJECTED
+            </div>
+
+            <p class="message">
+                Your application has a higher probability of rejection based on the provided details.
+            </p>
+
+        {% endif %}
+
+        <div class="confidence-box">
+            <h3>Prediction Confidence</h3>
+            <h1>{{ confidence }}%</h1>
+        </div>
+
+        <div class="summary">
+
+            <h2>Applicant Summary</h2>
+
+            <div class="summary-item">
+                <span>Annual Income</span>
+                <span>₹ {{ annual_income }}</span>
+            </div>
+
+            <div class="summary-item">
+                <span>Age</span>
+                <span>{{ age }}</span>
+            </div>
+
+            <div class="summary-item">
+                <span>Existing Loans</span>
+                <span>{{ loans }}</span>
+            </div>
+
+            <div class="summary-item">
+                <span>EMI Past Dues</span>
+                <span>{{ dues }}</span>
+            </div>
+
+        </div>
+
+        <a href="/" class="back-btn">
+            Predict Another Application
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

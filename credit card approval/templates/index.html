@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Approval Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>SmartBridge</h2>
+</div>
+
+<div class="container">
+
+    <h1>Credit Card Approval Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <div class="grid">
+
+            <div class="input-group">
+                <label>Gender</label>
+                <select name="gender" required>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Own Car or Not</label>
+                <select name="own_car" required>
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Own Real Estate</label>
+                <select name="own_real_estate" required>
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Total Annual Income</label>
+                <input type="number" name="annual_income" required>
+            </div>
+
+            <div class="input-group">
+                <label>Type of Income</label>
+                <select name="income_type" required>
+                    <option>Working</option>
+                    <option>Businessman</option>
+                    <option>Pensioner</option>
+                    <option>Student</option>
+                    <option>Government Employee</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Education</label>
+                <select name="education" required>
+                    <option>High School</option>
+                    <option>Graduate</option>
+                    <option>Higher Education</option>
+                    <option>Post Graduate</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Family Status</label>
+                <select name="family_status" required>
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Divorced</option>
+                    <option>Widowed</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Type of Housing</label>
+                <select name="housing_type" required>
+                    <option>House/Apartment</option>
+                    <option>Rented</option>
+                    <option>With Parents</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Age</label>
+                <input type="number" name="age" required>
+            </div>
+
+            <div class="input-group">
+                <label>Years Employed</label>
+                <input type="number" name="years_employed" required>
+            </div>
+
+            <div class="input-group">
+                <label>Family Members</label>
+                <input type="number" name="family_members" required>
+            </div>
+
+            <div class="input-group">
+                <label>EMI Paid Off</label>
+                <input type="number" name="emi_paid_off" required>
+            </div>
+
+            <div class="input-group">
+                <label>EMI Past Dues</label>
+                <input type="number" name="emi_past_dues" required>
+            </div>
+
+            <div class="input-group">
+                <label>Number of Loans</label>
+                <input type="number" name="number_of_loans" required>
+            </div>
+
+        </div>
+
+        <button type="submit" class="predict-btn">
+            Predict
+        </button>
+
+    </form>
+
+</div>
+</body>
+</html>

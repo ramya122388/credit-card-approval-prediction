@@ -1,0 +1,1001 @@
+Gender,Own_Car,Own_Real_Estate,Annual_Income,Income_Type,Education,Family_Status,Housing_Type,Age,Years_Employed,Family_Members,EMI_Paid_Off,EMI_Past_Dues,Number_of_Loans,Approval_Status
+Male,No,Yes,870263,Working,Higher Education,Single,With Parents,28,16,7,20,5,6,Approved
+Female,Yes,No,1544209,Businessman,High School,Widowed,Rented,65,2,8,16,6,3,Approved
+Female,No,No,1355761,Pensioner,Graduate,Widowed,With Parents,58,28,4,1,8,1,Approved
+Female,Yes,No,652075,Student,High School,Widowed,House/Apartment,59,14,6,17,8,3,Approved
+Male,No,No,1759389,Businessman,Higher Education,Divorced,House/Apartment,34,23,7,19,4,5,Approved
+Male,Yes,Yes,341491,Pensioner,High School,Divorced,House/Apartment,52,6,8,4,8,2,Rejected
+Male,Yes,No,363040,Pensioner,Post Graduate,Single,House/Apartment,59,19,7,0,7,3,Rejected
+Male,No,Yes,1310646,Student,Graduate,Single,With Parents,55,11,1,17,5,4,Approved
+Male,No,No,164144,Student,Graduate,Single,House/Apartment,55,23,1,5,5,6,Rejected
+Male,Yes,Yes,114379,Student,Higher Education,Divorced,Rented,44,27,3,17,8,5,Rejected
+Male,No,Yes,962970,Working,Graduate,Single,Rented,60,23,1,7,3,4,Approved
+Male,Yes,No,1267786,Student,Graduate,Widowed,With Parents,57,22,7,13,6,3,Approved
+Female,Yes,Yes,164795,Pensioner,Post Graduate,Single,Rented,42,17,1,19,8,5,Rejected
+Male,No,No,1805009,Government Employee,Higher Education,Single,House/Apartment,64,33,6,10,4,1,Approved
+Female,Yes,Yes,1809593,Student,Higher Education,Divorced,House/Apartment,60,11,4,8,4,1,Approved
+Male,No,No,1410919,Student,High School,Divorced,With Parents,55,12,4,23,6,5,Approved
+Male,Yes,Yes,1866515,Businessman,Graduate,Widowed,With Parents,59,23,2,4,2,0,Approved
+Female,Yes,No,531866,Student,Graduate,Widowed,Rented,36,18,5,19,8,4,Approved
+Male,Yes,Yes,1518665,Businessman,Post Graduate,Widowed,House/Apartment,54,33,1,18,7,2,Approved
+Male,No,No,1072418,Government Employee,High School,Widowed,House/Apartment,57,32,4,20,3,2,Approved
+Male,No,Yes,844048,Government Employee,Post Graduate,Single,House/Apartment,34,21,3,11,6,0,Approved
+Male,No,No,688402,Government Employee,High School,Married,With Parents,65,14,6,16,5,4,Approved
+Female,Yes,No,1767584,Pensioner,High School,Married,House/Apartment,42,32,6,24,8,5,Approved
+Female,Yes,No,446697,Student,Post Graduate,Married,House/Apartment,34,12,2,18,7,5,Approved
+Male,No,Yes,923979,Businessman,Higher Education,Single,Rented,31,29,6,17,7,5,Approved
+Male,Yes,No,1058242,Government Employee,Graduate,Divorced,Rented,21,10,4,4,6,5,Rejected
+Male,Yes,Yes,237143,Businessman,High School,Widowed,With Parents,53,18,7,18,1,4,Approved
+Female,Yes,Yes,1475475,Working,High School,Widowed,With Parents,37,15,8,15,3,0,Approved
+Female,Yes,Yes,361510,Government Employee,Graduate,Divorced,Rented,48,29,4,7,8,1,Approved
+Male,Yes,Yes,764682,Government Employee,Higher Education,Married,With Parents,51,1,8,8,8,4,Rejected
+Male,Yes,Yes,1652944,Pensioner,High School,Single,With Parents,32,19,7,16,0,1,Approved
+Female,Yes,Yes,1910065,Working,Post Graduate,Widowed,With Parents,64,32,8,0,4,6,Rejected
+Female,Yes,No,147989,Working,Graduate,Single,With Parents,32,30,7,13,4,2,Approved
+Male,Yes,Yes,960250,Working,Post Graduate,Married,With Parents,31,3,6,10,5,1,Approved
+Male,No,No,1048491,Working,Higher Education,Married,With Parents,21,27,5,7,2,1,Approved
+Female,No,No,478860,Pensioner,Post Graduate,Widowed,Rented,30,28,1,19,8,0,Approved
+Female,No,No,900439,Pensioner,Graduate,Divorced,House/Apartment,44,12,4,1,2,2,Approved
+Female,No,No,494594,Businessman,Post Graduate,Single,With Parents,41,19,5,3,4,5,Rejected
+Male,No,Yes,209888,Pensioner,Higher Education,Single,With Parents,25,32,6,14,5,2,Approved
+Female,No,Yes,1131227,Businessman,Post Graduate,Divorced,With Parents,59,28,1,4,8,6,Rejected
+Female,Yes,Yes,289850,Student,High School,Widowed,House/Apartment,39,6,4,17,6,2,Approved
+Male,Yes,No,1114664,Working,Higher Education,Widowed,With Parents,55,17,3,16,3,1,Approved
+Female,No,Yes,564789,Student,Graduate,Widowed,With Parents,38,35,5,14,0,1,Approved
+Male,No,Yes,224113,Working,Post Graduate,Widowed,Rented,58,1,1,18,1,2,Approved
+Male,Yes,No,1954563,Businessman,High School,Single,With Parents,54,28,4,2,3,6,Rejected
+Female,Yes,No,513566,Working,High School,Divorced,With Parents,57,1,3,24,7,0,Approved
+Female,No,Yes,1382541,Pensioner,High School,Widowed,House/Apartment,21,27,7,17,6,0,Approved
+Female,No,Yes,1319389,Working,Higher Education,Married,With Parents,30,32,8,22,0,4,Approved
+Female,Yes,Yes,709351,Student,High School,Divorced,Rented,33,1,6,6,3,6,Rejected
+Female,No,Yes,1709672,Government Employee,Graduate,Married,With Parents,35,6,2,19,6,2,Approved
+Male,No,Yes,1813691,Working,Higher Education,Married,With Parents,56,21,4,17,0,4,Approved
+Female,No,Yes,971797,Student,Post Graduate,Single,With Parents,50,21,3,2,0,6,Approved
+Female,No,Yes,424931,Student,High School,Widowed,Rented,63,34,7,24,1,3,Approved
+Male,No,Yes,1335111,Working,Graduate,Married,House/Apartment,56,20,4,12,0,0,Approved
+Female,No,No,1632203,Pensioner,Post Graduate,Divorced,With Parents,27,8,8,11,6,6,Approved
+Female,Yes,Yes,490755,Student,High School,Widowed,Rented,50,10,5,5,0,6,Approved
+Male,No,No,1253353,Student,Higher Education,Widowed,With Parents,51,10,8,21,8,1,Approved
+Male,No,Yes,1567360,Pensioner,High School,Single,House/Apartment,42,32,6,0,6,2,Approved
+Female,No,Yes,660743,Working,High School,Widowed,Rented,36,23,5,24,8,5,Approved
+Female,No,No,733457,Businessman,Higher Education,Single,With Parents,26,14,4,22,2,0,Approved
+Female,No,No,1755059,Working,Graduate,Single,With Parents,65,3,1,4,3,0,Approved
+Male,Yes,Yes,1237323,Working,Graduate,Widowed,Rented,50,16,2,10,1,2,Approved
+Male,Yes,No,818946,Businessman,High School,Married,House/Apartment,22,20,3,14,5,1,Approved
+Male,No,Yes,1929155,Government Employee,High School,Single,House/Apartment,30,17,3,24,3,1,Approved
+Female,No,Yes,1550907,Working,Post Graduate,Widowed,House/Apartment,21,9,2,4,5,3,Approved
+Female,No,Yes,193447,Pensioner,High School,Married,House/Apartment,22,23,5,9,3,2,Approved
+Female,Yes,Yes,1749219,Businessman,Graduate,Divorced,House/Apartment,60,21,2,16,5,3,Approved
+Male,Yes,Yes,1267672,Government Employee,High School,Divorced,With Parents,52,31,4,22,5,2,Approved
+Female,Yes,Yes,1611938,Pensioner,Post Graduate,Single,House/Apartment,23,31,5,7,8,4,Approved
+Male,Yes,No,1061287,Student,Post Graduate,Married,With Parents,58,27,4,20,2,0,Approved
+Male,Yes,No,923536,Pensioner,Graduate,Divorced,Rented,48,17,3,18,3,2,Approved
+Male,Yes,No,1829716,Student,Higher Education,Widowed,House/Apartment,52,15,6,8,1,3,Approved
+Male,No,No,124744,Pensioner,Higher Education,Widowed,Rented,27,22,8,10,0,3,Approved
+Male,Yes,Yes,1143445,Government Employee,Graduate,Divorced,Rented,58,4,4,4,8,1,Approved
+Male,Yes,No,266067,Government Employee,Higher Education,Married,House/Apartment,25,33,2,5,6,6,Rejected
+Female,Yes,Yes,1799964,Businessman,Graduate,Divorced,Rented,64,6,2,12,6,5,Approved
+Female,No,No,691232,Government Employee,High School,Single,House/Apartment,41,2,5,13,0,0,Approved
+Male,Yes,Yes,653317,Pensioner,High School,Widowed,Rented,25,29,7,10,8,5,Approved
+Female,Yes,No,1441070,Student,Post Graduate,Single,Rented,53,0,2,10,3,3,Approved
+Female,No,No,1683813,Student,Post Graduate,Married,With Parents,65,8,3,16,1,4,Approved
+Male,No,Yes,1420459,Student,Graduate,Widowed,Rented,64,13,7,7,6,4,Approved
+Female,No,Yes,677986,Working,Higher Education,Married,With Parents,46,29,2,24,6,3,Approved
+Male,No,Yes,897491,Pensioner,Higher Education,Widowed,With Parents,53,0,5,14,7,0,Approved
+Female,Yes,No,1732920,Working,Graduate,Widowed,Rented,65,8,4,22,1,5,Approved
+Female,No,Yes,141647,Businessman,High School,Married,With Parents,43,12,8,24,5,4,Rejected
+Male,No,No,142169,Working,High School,Divorced,House/Apartment,45,19,3,11,0,0,Approved
+Male,No,No,766941,Pensioner,Higher Education,Single,House/Apartment,43,29,8,18,3,6,Approved
+Male,No,No,969314,Businessman,Post Graduate,Divorced,House/Apartment,47,7,7,3,1,2,Approved
+Female,No,Yes,1247562,Student,Post Graduate,Single,House/Apartment,60,28,7,15,3,4,Approved
+Male,Yes,Yes,1128717,Pensioner,Higher Education,Single,Rented,43,28,4,4,3,5,Rejected
+Female,No,No,789159,Pensioner,Graduate,Married,House/Apartment,23,19,5,22,0,1,Approved
+Female,Yes,No,1942157,Pensioner,Higher Education,Married,Rented,48,30,6,15,6,3,Approved
+Male,No,Yes,747694,Pensioner,Graduate,Divorced,House/Apartment,21,12,8,2,4,4,Rejected
+Female,No,No,522943,Working,Post Graduate,Married,Rented,24,6,5,6,2,3,Approved
+Male,No,No,305758,Student,Post Graduate,Married,Rented,48,34,8,12,7,2,Approved
+Male,Yes,No,1672627,Government Employee,Graduate,Single,With Parents,29,6,2,20,8,3,Approved
+Female,Yes,Yes,541908,Student,Higher Education,Divorced,With Parents,53,31,7,13,0,0,Approved
+Male,No,Yes,1387517,Working,Post Graduate,Married,Rented,51,1,1,24,0,3,Approved
+Male,No,No,455758,Businessman,High School,Widowed,Rented,57,31,7,6,2,2,Approved
+Female,Yes,Yes,268133,Student,Graduate,Divorced,Rented,40,13,7,22,1,5,Approved
+Male,No,Yes,719397,Government Employee,High School,Divorced,With Parents,61,1,7,20,2,4,Approved
+Male,Yes,No,746268,Government Employee,Higher Education,Single,With Parents,29,4,2,2,8,5,Rejected
+Female,No,No,1469030,Pensioner,Graduate,Widowed,With Parents,55,12,7,2,5,6,Rejected
+Male,No,Yes,827022,Working,High School,Widowed,Rented,23,2,5,7,2,2,Approved
+Male,No,No,1423260,Working,Graduate,Widowed,House/Apartment,56,20,7,19,4,1,Approved
+Female,No,Yes,787833,Government Employee,Graduate,Married,With Parents,21,33,2,16,5,6,Approved
+Female,No,No,1386971,Businessman,Graduate,Married,House/Apartment,26,30,6,14,3,2,Approved
+Male,No,No,459620,Businessman,High School,Widowed,With Parents,42,32,6,4,0,0,Approved
+Female,No,Yes,969206,Student,High School,Divorced,House/Apartment,41,15,3,5,8,1,Approved
+Female,No,Yes,642660,Government Employee,Higher Education,Divorced,Rented,53,1,7,16,7,6,Rejected
+Male,Yes,No,1261606,Working,High School,Single,With Parents,63,27,1,16,2,3,Approved
+Female,Yes,No,378573,Pensioner,Higher Education,Single,With Parents,42,31,2,14,6,4,Rejected
+Male,Yes,Yes,697667,Pensioner,Post Graduate,Single,House/Apartment,54,22,4,5,0,3,Approved
+Male,No,Yes,816042,Government Employee,Higher Education,Single,With Parents,37,23,1,9,6,1,Approved
+Male,Yes,Yes,1291676,Working,Post Graduate,Widowed,Rented,26,30,7,3,3,6,Rejected
+Female,No,Yes,259504,Pensioner,High School,Married,House/Apartment,26,14,3,15,8,1,Approved
+Male,No,Yes,1781549,Student,High School,Widowed,With Parents,21,2,5,4,0,4,Rejected
+Male,No,No,530418,Pensioner,Graduate,Widowed,Rented,63,26,5,18,5,0,Approved
+Male,Yes,No,1086617,Government Employee,High School,Divorced,House/Apartment,41,17,3,21,1,4,Approved
+Female,Yes,No,1659960,Government Employee,High School,Single,House/Apartment,28,31,1,11,2,4,Approved
+Male,Yes,No,115344,Student,Graduate,Divorced,With Parents,29,15,8,20,7,2,Approved
+Female,Yes,Yes,1159473,Businessman,Higher Education,Married,House/Apartment,38,14,6,4,0,0,Approved
+Male,No,No,288029,Businessman,Graduate,Widowed,With Parents,58,28,4,19,6,2,Approved
+Male,No,Yes,667436,Businessman,High School,Widowed,With Parents,24,35,1,24,2,2,Approved
+Male,Yes,Yes,1018312,Student,Graduate,Married,Rented,45,31,8,6,0,1,Approved
+Male,Yes,Yes,1329367,Pensioner,High School,Single,House/Apartment,64,0,5,16,6,5,Rejected
+Female,Yes,Yes,1834781,Businessman,Graduate,Married,With Parents,60,20,2,7,7,4,Approved
+Female,Yes,Yes,1552761,Working,High School,Divorced,With Parents,26,4,8,20,4,2,Approved
+Male,No,Yes,316307,Government Employee,Post Graduate,Married,Rented,30,10,3,12,5,5,Rejected
+Male,No,Yes,112129,Government Employee,High School,Single,Rented,41,27,8,5,8,3,Rejected
+Male,No,Yes,1050829,Working,High School,Widowed,House/Apartment,63,15,8,7,7,3,Approved
+Male,No,Yes,914270,Government Employee,Higher Education,Widowed,Rented,31,32,3,14,5,0,Approved
+Female,No,No,1262657,Pensioner,Higher Education,Married,With Parents,37,6,4,19,1,3,Approved
+Male,Yes,Yes,1746351,Businessman,Graduate,Married,Rented,24,9,3,1,8,4,Rejected
+Male,No,Yes,289943,Businessman,Post Graduate,Divorced,With Parents,43,32,3,19,6,4,Rejected
+Female,Yes,No,920132,Pensioner,High School,Widowed,House/Apartment,24,9,4,9,3,3,Approved
+Male,Yes,No,1427759,Student,High School,Single,With Parents,58,7,8,24,0,1,Approved
+Female,No,No,654325,Pensioner,Higher Education,Widowed,With Parents,54,29,2,24,3,6,Approved
+Female,Yes,No,636224,Pensioner,Graduate,Widowed,Rented,26,15,1,0,8,3,Approved
+Male,No,Yes,446049,Working,High School,Widowed,House/Apartment,48,8,6,2,0,4,Approved
+Male,Yes,No,1355544,Working,Graduate,Married,Rented,62,5,4,9,2,4,Approved
+Female,No,No,1241930,Government Employee,Higher Education,Married,Rented,41,20,3,5,6,6,Rejected
+Female,Yes,No,1729995,Businessman,Post Graduate,Widowed,Rented,63,31,1,23,3,2,Approved
+Male,No,Yes,1080900,Student,Post Graduate,Widowed,With Parents,26,8,3,8,4,0,Approved
+Female,Yes,No,1961928,Working,Post Graduate,Married,With Parents,43,2,5,7,7,1,Approved
+Male,No,Yes,1161362,Pensioner,Higher Education,Married,Rented,55,21,3,6,2,1,Approved
+Female,Yes,Yes,149224,Working,Graduate,Single,Rented,62,1,2,3,5,1,Rejected
+Male,No,No,1812488,Working,Graduate,Widowed,Rented,52,2,8,0,3,0,Rejected
+Male,Yes,Yes,1673105,Working,Graduate,Married,Rented,63,30,1,21,1,5,Approved
+Male,Yes,No,1441578,Businessman,Higher Education,Married,With Parents,27,3,2,13,4,5,Approved
+Female,Yes,Yes,489775,Working,Post Graduate,Divorced,House/Apartment,25,29,7,20,2,0,Approved
+Female,No,No,1705090,Student,Post Graduate,Divorced,With Parents,35,7,3,15,7,4,Approved
+Female,No,No,673126,Businessman,Graduate,Married,House/Apartment,37,19,1,21,1,0,Approved
+Male,No,No,886415,Government Employee,Graduate,Single,House/Apartment,33,14,2,11,3,6,Approved
+Male,Yes,Yes,1064619,Pensioner,Graduate,Married,House/Apartment,23,2,4,12,4,1,Approved
+Male,No,Yes,1031564,Government Employee,Graduate,Divorced,House/Apartment,24,25,6,21,1,2,Approved
+Male,No,No,1944710,Pensioner,High School,Divorced,With Parents,63,25,1,1,7,2,Approved
+Female,Yes,Yes,496790,Government Employee,Higher Education,Married,With Parents,31,11,6,5,0,0,Approved
+Female,Yes,No,1810589,Working,Higher Education,Married,With Parents,36,16,5,14,6,2,Approved
+Male,Yes,Yes,839423,Student,High School,Widowed,With Parents,53,30,4,17,1,1,Approved
+Female,No,No,1146889,Working,Graduate,Divorced,House/Apartment,22,19,1,21,5,1,Approved
+Female,Yes,No,892153,Working,Post Graduate,Widowed,Rented,55,33,5,23,4,3,Approved
+Male,No,Yes,1681136,Businessman,Graduate,Single,House/Apartment,39,15,2,8,7,0,Approved
+Female,Yes,Yes,1679135,Working,Higher Education,Divorced,Rented,29,30,4,20,4,2,Approved
+Male,Yes,Yes,905303,Pensioner,High School,Married,With Parents,40,19,3,0,8,1,Approved
+Female,No,No,1115886,Student,Graduate,Widowed,With Parents,45,14,3,22,2,5,Approved
+Female,Yes,No,1663069,Government Employee,High School,Married,Rented,31,13,5,8,5,5,Approved
+Female,No,No,1180457,Student,High School,Widowed,Rented,33,31,8,8,1,5,Approved
+Female,Yes,No,655410,Pensioner,Graduate,Widowed,House/Apartment,51,14,1,18,2,5,Approved
+Male,No,Yes,1539330,Working,High School,Married,Rented,50,29,3,7,4,2,Approved
+Female,Yes,No,146362,Businessman,High School,Widowed,House/Apartment,33,0,6,22,0,1,Approved
+Female,Yes,No,545565,Businessman,Post Graduate,Widowed,House/Apartment,61,35,3,5,4,5,Rejected
+Male,Yes,Yes,562509,Government Employee,Post Graduate,Married,Rented,34,34,7,23,4,2,Approved
+Female,Yes,Yes,1617480,Pensioner,Graduate,Divorced,Rented,65,33,4,3,4,0,Approved
+Male,Yes,No,580301,Student,High School,Widowed,House/Apartment,34,14,3,4,7,4,Rejected
+Female,Yes,No,1926277,Pensioner,Higher Education,Divorced,House/Apartment,21,17,7,14,3,0,Approved
+Male,Yes,Yes,1558319,Student,Post Graduate,Married,House/Apartment,41,35,5,24,1,3,Approved
+Female,Yes,Yes,1229617,Working,High School,Widowed,House/Apartment,34,5,7,16,8,5,Approved
+Female,Yes,Yes,1609784,Student,High School,Divorced,With Parents,39,9,3,5,3,0,Approved
+Female,Yes,No,127902,Student,Graduate,Divorced,With Parents,35,26,8,7,8,6,Rejected
+Male,Yes,Yes,488799,Businessman,Higher Education,Married,Rented,38,1,1,10,0,4,Approved
+Male,No,No,749299,Government Employee,Graduate,Single,With Parents,57,14,2,20,8,6,Approved
+Male,No,No,1698774,Businessman,Post Graduate,Single,With Parents,49,29,8,21,2,5,Approved
+Male,Yes,Yes,329430,Businessman,Post Graduate,Widowed,Rented,33,35,2,0,5,4,Rejected
+Male,No,No,1491231,Pensioner,Post Graduate,Married,Rented,29,33,1,23,4,4,Approved
+Male,Yes,No,558657,Working,Graduate,Divorced,Rented,28,22,5,17,5,5,Approved
+Male,No,No,464344,Pensioner,High School,Divorced,House/Apartment,60,10,8,16,2,6,Approved
+Male,No,No,1213022,Working,Higher Education,Widowed,House/Apartment,62,26,7,6,0,5,Approved
+Male,No,No,329973,Working,Post Graduate,Married,House/Apartment,27,9,2,16,3,2,Approved
+Female,Yes,Yes,281386,Working,Post Graduate,Widowed,With Parents,23,9,8,17,6,0,Approved
+Female,No,No,1991819,Student,High School,Divorced,House/Apartment,21,27,5,2,4,5,Rejected
+Male,No,No,663861,Pensioner,Post Graduate,Divorced,With Parents,22,27,5,2,8,5,Rejected
+Female,No,Yes,1660707,Student,Higher Education,Widowed,House/Apartment,31,28,6,17,4,5,Approved
+Female,No,No,1289434,Government Employee,High School,Single,Rented,64,20,2,15,4,6,Approved
+Female,Yes,No,210972,Pensioner,Graduate,Divorced,With Parents,65,29,3,8,0,2,Approved
+Female,Yes,Yes,419095,Pensioner,Post Graduate,Married,House/Apartment,28,32,1,9,2,2,Approved
+Male,No,Yes,1140117,Government Employee,Post Graduate,Divorced,House/Apartment,53,8,5,23,6,6,Approved
+Male,Yes,Yes,818474,Working,Post Graduate,Divorced,With Parents,36,1,5,1,7,2,Rejected
+Male,Yes,No,1220282,Businessman,High School,Single,Rented,27,34,2,6,4,6,Approved
+Male,Yes,No,799030,Student,Post Graduate,Divorced,House/Apartment,29,24,5,11,7,1,Approved
+Male,No,Yes,1425836,Businessman,Post Graduate,Single,House/Apartment,58,26,7,1,5,0,Approved
+Male,No,No,148728,Pensioner,Higher Education,Divorced,With Parents,30,13,5,23,7,5,Rejected
+Female,Yes,No,338026,Working,Graduate,Widowed,Rented,35,13,7,3,3,0,Rejected
+Female,No,Yes,565261,Businessman,Graduate,Divorced,With Parents,25,1,5,23,3,4,Rejected
+Female,No,Yes,1497656,Businessman,Post Graduate,Divorced,With Parents,61,26,8,22,6,2,Approved
+Male,No,Yes,1407124,Businessman,Higher Education,Single,Rented,31,28,7,19,0,5,Approved
+Female,Yes,No,1554920,Pensioner,High School,Married,House/Apartment,60,2,8,3,6,0,Rejected
+Male,No,Yes,143949,Student,Post Graduate,Single,With Parents,54,14,5,15,6,1,Approved
+Male,No,Yes,203699,Working,High School,Divorced,House/Apartment,58,16,8,24,0,1,Approved
+Male,No,No,377717,Student,High School,Single,Rented,28,16,1,9,2,1,Approved
+Male,No,Yes,604647,Businessman,High School,Widowed,With Parents,55,22,2,2,2,3,Approved
+Male,No,No,1653850,Working,Graduate,Single,Rented,34,20,5,6,6,1,Approved
+Female,Yes,No,978210,Pensioner,High School,Married,With Parents,53,12,8,20,7,0,Approved
+Female,No,No,1112395,Businessman,Higher Education,Widowed,With Parents,40,23,1,16,4,0,Approved
+Male,Yes,Yes,1374334,Pensioner,Post Graduate,Divorced,House/Apartment,64,7,1,8,8,6,Approved
+Female,No,No,1960170,Businessman,High School,Married,With Parents,55,28,8,6,7,6,Approved
+Male,No,Yes,110118,Working,High School,Single,Rented,51,27,8,1,1,2,Approved
+Male,No,No,1183467,Working,Graduate,Divorced,With Parents,28,33,6,24,2,0,Approved
+Male,No,Yes,1440255,Pensioner,High School,Married,With Parents,44,2,5,10,6,6,Rejected
+Female,No,Yes,991143,Pensioner,Higher Education,Widowed,With Parents,34,1,1,17,4,6,Rejected
+Male,No,Yes,834087,Businessman,Graduate,Divorced,House/Apartment,58,33,8,22,5,0,Approved
+Male,No,No,1341812,Student,Graduate,Widowed,Rented,36,15,2,12,7,3,Approved
+Male,Yes,Yes,1454983,Businessman,High School,Divorced,With Parents,28,3,8,2,3,4,Rejected
+Female,No,No,411436,Working,Graduate,Divorced,With Parents,26,17,1,2,8,2,Approved
+Female,Yes,No,239877,Working,High School,Married,Rented,63,11,7,7,6,3,Approved
+Male,No,Yes,1322483,Pensioner,High School,Widowed,With Parents,52,7,6,5,3,5,Rejected
+Male,Yes,Yes,260416,Government Employee,Higher Education,Married,Rented,65,16,5,0,5,0,Rejected
+Male,No,No,1478942,Pensioner,Post Graduate,Single,House/Apartment,36,1,1,11,1,3,Approved
+Female,Yes,Yes,1048437,Pensioner,Post Graduate,Widowed,House/Apartment,49,15,5,3,2,3,Approved
+Male,Yes,Yes,357505,Pensioner,Graduate,Single,House/Apartment,47,31,7,21,2,4,Approved
+Male,No,Yes,1701014,Pensioner,Graduate,Single,With Parents,58,4,7,21,6,4,Approved
+Female,Yes,Yes,1375626,Businessman,Graduate,Married,Rented,52,10,3,19,0,2,Approved
+Female,No,Yes,304054,Pensioner,High School,Widowed,Rented,46,35,3,20,7,2,Approved
+Male,Yes,No,363803,Government Employee,Graduate,Widowed,House/Apartment,26,15,4,8,1,1,Approved
+Male,Yes,No,1726108,Businessman,Higher Education,Married,House/Apartment,46,32,1,6,0,4,Approved
+Female,Yes,Yes,434926,Pensioner,Higher Education,Married,Rented,41,0,1,8,7,5,Rejected
+Female,No,Yes,891582,Student,Graduate,Married,Rented,40,28,8,21,5,5,Approved
+Female,No,Yes,852801,Businessman,Post Graduate,Widowed,Rented,62,27,7,3,8,4,Rejected
+Female,No,No,1865402,Student,High School,Widowed,House/Apartment,38,23,5,23,7,1,Approved
+Male,Yes,No,121391,Working,Graduate,Married,With Parents,49,32,3,8,7,6,Rejected
+Male,No,No,1132040,Working,Post Graduate,Single,Rented,29,13,6,20,1,6,Approved
+Female,Yes,Yes,252492,Government Employee,Higher Education,Single,With Parents,30,29,3,23,4,5,Rejected
+Male,Yes,Yes,1488154,Student,Post Graduate,Married,With Parents,53,21,8,11,7,6,Approved
+Male,Yes,No,656598,Pensioner,Higher Education,Married,House/Apartment,21,24,2,2,0,0,Approved
+Female,Yes,Yes,540275,Student,Post Graduate,Single,House/Apartment,22,13,6,11,0,3,Approved
+Female,No,No,949623,Student,Post Graduate,Widowed,With Parents,25,27,6,8,5,5,Approved
+Male,Yes,No,1530323,Pensioner,High School,Widowed,Rented,54,35,5,13,2,3,Approved
+Male,No,No,920580,Pensioner,Graduate,Divorced,With Parents,62,15,4,22,6,5,Approved
+Male,No,No,1805546,Businessman,Higher Education,Divorced,House/Apartment,60,12,3,20,0,3,Approved
+Female,Yes,Yes,1193425,Pensioner,Higher Education,Single,With Parents,63,6,4,21,4,5,Approved
+Female,Yes,No,469194,Businessman,Graduate,Widowed,With Parents,56,31,2,15,8,4,Approved
+Female,Yes,No,166241,Businessman,Post Graduate,Divorced,House/Apartment,57,10,3,22,3,4,Rejected
+Male,Yes,No,1794539,Pensioner,Post Graduate,Widowed,With Parents,48,16,8,8,2,2,Approved
+Female,Yes,Yes,1884607,Pensioner,Graduate,Widowed,With Parents,43,14,2,9,1,3,Approved
+Female,Yes,Yes,1814319,Government Employee,Higher Education,Divorced,House/Apartment,63,27,8,20,0,5,Approved
+Male,Yes,No,1497231,Working,High School,Divorced,Rented,25,11,3,24,8,4,Approved
+Male,No,No,1905899,Working,Post Graduate,Divorced,Rented,32,6,6,9,4,0,Approved
+Female,Yes,No,1106366,Student,High School,Widowed,House/Apartment,34,17,3,6,3,5,Approved
+Female,Yes,Yes,1083649,Student,Graduate,Married,Rented,35,35,7,6,2,2,Approved
+Male,Yes,No,624390,Government Employee,High School,Widowed,With Parents,43,10,2,12,2,0,Approved
+Female,No,Yes,330017,Government Employee,Higher Education,Widowed,House/Apartment,54,2,1,21,5,2,Rejected
+Male,No,Yes,891369,Businessman,Graduate,Widowed,Rented,63,13,8,17,2,1,Approved
+Female,Yes,No,1285708,Businessman,Higher Education,Single,Rented,61,26,4,15,0,2,Approved
+Male,No,No,1735424,Government Employee,High School,Widowed,Rented,42,3,4,10,7,0,Approved
+Female,No,No,931013,Working,Graduate,Married,Rented,35,14,4,10,1,0,Approved
+Male,Yes,Yes,1072699,Government Employee,High School,Divorced,House/Apartment,39,30,7,20,7,2,Approved
+Male,No,Yes,539687,Student,Graduate,Widowed,House/Apartment,52,12,8,9,7,3,Approved
+Female,Yes,No,1681794,Businessman,Graduate,Married,With Parents,53,25,8,12,7,6,Approved
+Male,Yes,No,1007345,Pensioner,Higher Education,Divorced,Rented,35,14,8,24,2,4,Approved
+Female,Yes,No,1613442,Pensioner,Higher Education,Widowed,With Parents,44,4,6,13,0,1,Approved
+Male,No,Yes,1649166,Businessman,Higher Education,Widowed,With Parents,21,17,3,20,4,2,Approved
+Male,No,Yes,352850,Government Employee,Higher Education,Widowed,Rented,36,14,7,6,6,2,Approved
+Female,Yes,No,842064,Working,High School,Divorced,Rented,27,27,2,21,1,4,Approved
+Female,No,Yes,261087,Businessman,Post Graduate,Widowed,With Parents,45,7,1,9,0,2,Approved
+Female,Yes,Yes,1167942,Working,High School,Married,With Parents,62,15,6,19,8,0,Approved
+Male,Yes,Yes,1178692,Pensioner,High School,Widowed,With Parents,56,4,2,21,7,4,Approved
+Male,No,No,487246,Working,Graduate,Single,With Parents,48,18,4,4,2,2,Approved
+Male,No,No,1588139,Businessman,Graduate,Single,House/Apartment,24,7,7,15,2,1,Approved
+Female,Yes,Yes,1301557,Pensioner,Post Graduate,Divorced,Rented,57,24,4,23,0,1,Approved
+Female,Yes,Yes,689187,Student,Graduate,Single,Rented,33,2,4,22,3,5,Rejected
+Male,No,No,137085,Student,Graduate,Divorced,Rented,47,5,1,20,7,3,Approved
+Male,No,Yes,118817,Student,Post Graduate,Married,House/Apartment,47,2,8,8,2,4,Rejected
+Male,No,Yes,1276000,Businessman,Higher Education,Widowed,With Parents,48,7,6,11,3,2,Approved
+Male,No,Yes,1927952,Pensioner,Graduate,Single,Rented,54,6,2,8,5,2,Approved
+Male,No,No,1582496,Student,Higher Education,Single,House/Apartment,23,11,4,7,0,1,Approved
+Male,No,No,1189687,Government Employee,High School,Married,With Parents,38,31,8,20,3,0,Approved
+Male,Yes,Yes,258561,Student,Graduate,Widowed,With Parents,25,4,7,3,3,2,Rejected
+Female,No,Yes,148167,Working,Post Graduate,Widowed,With Parents,32,1,6,2,0,6,Rejected
+Female,No,No,204157,Student,Higher Education,Widowed,With Parents,40,20,2,22,3,3,Approved
+Female,Yes,No,1950616,Working,High School,Widowed,Rented,61,29,5,14,3,4,Approved
+Female,Yes,No,1740979,Government Employee,Post Graduate,Widowed,House/Apartment,42,20,8,12,4,0,Approved
+Female,Yes,Yes,1722659,Pensioner,Higher Education,Divorced,Rented,49,31,7,1,3,3,Approved
+Male,Yes,No,926769,Pensioner,Post Graduate,Single,House/Apartment,64,19,6,15,5,0,Approved
+Male,Yes,Yes,1248847,Working,Higher Education,Widowed,House/Apartment,22,23,1,21,1,0,Approved
+Male,No,No,581614,Pensioner,Graduate,Divorced,With Parents,35,8,3,21,4,4,Approved
+Female,Yes,Yes,784862,Pensioner,Higher Education,Single,With Parents,25,9,6,17,8,1,Approved
+Female,No,Yes,1986959,Working,Post Graduate,Married,With Parents,52,25,5,6,0,3,Approved
+Female,No,Yes,828121,Student,Post Graduate,Widowed,House/Apartment,55,31,8,17,7,0,Approved
+Female,No,Yes,1648713,Student,Higher Education,Divorced,With Parents,37,22,3,21,0,6,Approved
+Female,Yes,Yes,1739188,Working,Post Graduate,Single,Rented,45,11,3,15,8,6,Approved
+Female,Yes,No,1297857,Businessman,High School,Widowed,With Parents,64,32,7,3,8,4,Rejected
+Male,No,No,574013,Pensioner,Post Graduate,Divorced,House/Apartment,65,28,2,14,7,5,Approved
+Female,No,No,291279,Working,High School,Married,House/Apartment,63,21,8,22,6,2,Approved
+Female,No,Yes,335855,Government Employee,Higher Education,Married,Rented,59,0,4,1,3,6,Rejected
+Female,No,No,1624166,Student,Post Graduate,Widowed,With Parents,50,33,7,20,3,6,Approved
+Male,Yes,Yes,1461903,Working,Graduate,Widowed,House/Apartment,22,31,1,24,5,4,Approved
+Male,Yes,No,1643511,Student,Post Graduate,Widowed,With Parents,36,30,2,6,5,3,Approved
+Female,No,No,1689071,Student,High School,Divorced,With Parents,31,11,7,23,6,6,Approved
+Male,Yes,Yes,406295,Pensioner,Post Graduate,Single,House/Apartment,56,28,1,20,5,2,Approved
+Male,No,Yes,1640093,Government Employee,High School,Divorced,Rented,42,17,8,0,6,4,Rejected
+Male,Yes,Yes,292125,Businessman,Graduate,Married,Rented,64,0,8,10,8,1,Rejected
+Male,No,Yes,736673,Student,High School,Widowed,House/Apartment,50,19,8,0,0,3,Approved
+Male,No,No,1482393,Working,Post Graduate,Single,Rented,40,15,6,11,7,1,Approved
+Male,No,Yes,975282,Student,Higher Education,Single,With Parents,36,3,5,19,0,4,Approved
+Female,No,Yes,1474460,Pensioner,Graduate,Married,With Parents,24,25,2,0,8,3,Approved
+Female,Yes,No,1624907,Government Employee,Higher Education,Divorced,House/Apartment,65,32,2,13,6,2,Approved
+Male,Yes,Yes,502790,Pensioner,Higher Education,Married,With Parents,45,18,7,20,2,0,Approved
+Female,No,Yes,482287,Businessman,Graduate,Married,Rented,29,25,6,21,3,0,Approved
+Female,Yes,Yes,336811,Government Employee,High School,Divorced,Rented,24,27,8,22,2,3,Approved
+Male,No,No,1727469,Pensioner,Post Graduate,Divorced,Rented,53,33,4,20,7,6,Approved
+Female,No,Yes,870225,Government Employee,Higher Education,Widowed,House/Apartment,49,26,4,16,5,2,Approved
+Male,No,Yes,125308,Government Employee,High School,Widowed,Rented,54,0,3,24,6,6,Rejected
+Female,Yes,Yes,1789597,Businessman,Graduate,Married,Rented,49,28,1,6,6,4,Approved
+Male,Yes,No,163461,Government Employee,Post Graduate,Married,Rented,36,34,4,16,8,0,Approved
+Female,Yes,Yes,295361,Working,Post Graduate,Married,House/Apartment,51,23,1,23,3,2,Approved
+Male,No,No,200153,Student,Post Graduate,Widowed,House/Apartment,43,33,3,0,4,3,Rejected
+Male,No,Yes,654851,Student,Post Graduate,Divorced,With Parents,39,35,1,8,6,4,Approved
+Female,No,Yes,1917583,Student,Higher Education,Married,With Parents,38,13,7,9,5,1,Approved
+Male,No,No,337029,Working,Post Graduate,Single,Rented,34,3,8,22,1,1,Approved
+Female,Yes,No,711165,Businessman,Graduate,Divorced,Rented,41,4,6,5,7,6,Rejected
+Male,Yes,Yes,1141639,Working,High School,Single,With Parents,40,29,6,10,3,5,Approved
+Male,No,No,1267481,Government Employee,Graduate,Married,With Parents,54,32,5,10,7,4,Approved
+Female,No,Yes,1102129,Businessman,Graduate,Divorced,House/Apartment,38,27,7,5,6,5,Rejected
+Male,No,No,285124,Businessman,Post Graduate,Widowed,Rented,50,23,1,8,5,2,Approved
+Male,Yes,Yes,1508873,Pensioner,Post Graduate,Widowed,Rented,65,9,7,13,3,1,Approved
+Male,Yes,No,1793387,Pensioner,Higher Education,Widowed,Rented,25,12,7,18,2,6,Approved
+Female,Yes,No,1073862,Pensioner,Higher Education,Divorced,Rented,32,23,4,7,8,1,Approved
+Male,No,No,1107521,Pensioner,Higher Education,Single,House/Apartment,24,28,3,23,1,4,Approved
+Male,Yes,No,1211854,Student,Graduate,Widowed,With Parents,62,32,7,9,3,3,Approved
+Female,No,Yes,1114851,Working,High School,Married,House/Apartment,35,28,4,11,1,3,Approved
+Female,Yes,Yes,485955,Working,Higher Education,Divorced,House/Apartment,55,29,8,22,6,4,Approved
+Female,Yes,No,1032078,Pensioner,High School,Widowed,House/Apartment,29,30,2,15,5,2,Approved
+Male,Yes,Yes,478232,Government Employee,Graduate,Divorced,House/Apartment,41,12,1,18,5,1,Approved
+Female,Yes,No,1175482,Working,Higher Education,Widowed,With Parents,23,6,8,23,7,6,Approved
+Female,Yes,Yes,1424034,Working,Graduate,Married,Rented,47,14,5,0,1,0,Approved
+Female,No,No,309785,Student,Higher Education,Married,Rented,45,33,8,24,3,0,Approved
+Female,Yes,Yes,645376,Pensioner,Post Graduate,Divorced,Rented,65,32,7,11,8,3,Approved
+Male,No,No,503278,Businessman,Post Graduate,Married,House/Apartment,61,26,8,3,5,6,Rejected
+Female,No,Yes,1469716,Pensioner,Graduate,Divorced,House/Apartment,35,34,2,7,8,6,Approved
+Female,No,No,1587254,Working,Graduate,Married,Rented,64,25,3,11,1,1,Approved
+Female,Yes,Yes,1694005,Working,Post Graduate,Married,With Parents,22,21,3,0,7,3,Approved
+Male,Yes,No,688223,Government Employee,Higher Education,Married,Rented,44,25,4,1,6,5,Rejected
+Female,Yes,Yes,536018,Working,Post Graduate,Widowed,With Parents,23,29,8,23,2,1,Approved
+Male,Yes,No,971110,Working,Post Graduate,Divorced,With Parents,61,11,7,11,7,2,Approved
+Male,No,No,1052179,Government Employee,Post Graduate,Married,With Parents,59,23,1,19,8,3,Approved
+Female,No,No,1486698,Pensioner,Higher Education,Single,House/Apartment,35,33,3,5,0,1,Approved
+Male,Yes,Yes,1057248,Government Employee,Higher Education,Single,House/Apartment,31,19,8,22,2,5,Approved
+Female,Yes,Yes,1696793,Businessman,Post Graduate,Single,House/Apartment,34,9,8,19,1,2,Approved
+Female,No,No,918229,Working,Higher Education,Widowed,With Parents,64,15,4,14,5,0,Approved
+Female,No,No,1011529,Pensioner,Higher Education,Married,With Parents,48,15,1,15,5,6,Approved
+Male,No,No,264344,Pensioner,Higher Education,Single,Rented,37,10,5,9,2,2,Approved
+Female,No,No,1006204,Working,Post Graduate,Married,Rented,26,33,8,8,1,1,Approved
+Female,Yes,Yes,615837,Working,High School,Divorced,With Parents,36,19,7,21,8,3,Approved
+Male,No,Yes,1669655,Government Employee,Post Graduate,Divorced,House/Apartment,59,33,6,0,4,5,Rejected
+Female,Yes,No,160460,Businessman,High School,Married,House/Apartment,46,13,7,5,7,4,Rejected
+Female,No,Yes,1646539,Pensioner,Post Graduate,Widowed,With Parents,31,26,7,8,7,5,Approved
+Male,No,No,686496,Businessman,Post Graduate,Divorced,With Parents,35,26,6,0,3,1,Approved
+Male,Yes,No,1872881,Government Employee,Higher Education,Single,With Parents,60,34,6,2,2,3,Approved
+Female,Yes,No,1889986,Student,Higher Education,Single,Rented,32,24,7,3,3,1,Approved
+Female,Yes,Yes,1292852,Working,Higher Education,Single,House/Apartment,55,9,3,23,7,0,Approved
+Male,No,No,1609066,Government Employee,Post Graduate,Divorced,House/Apartment,51,24,4,16,6,5,Approved
+Male,Yes,No,855227,Government Employee,Higher Education,Divorced,With Parents,27,6,7,21,6,4,Approved
+Female,Yes,Yes,1880645,Working,Higher Education,Widowed,Rented,55,12,3,15,7,1,Approved
+Male,No,No,1058071,Businessman,Post Graduate,Widowed,House/Apartment,52,19,3,22,8,5,Approved
+Male,Yes,Yes,1000188,Government Employee,High School,Divorced,With Parents,56,5,7,4,5,0,Approved
+Male,Yes,No,793350,Working,Higher Education,Single,With Parents,47,17,8,7,8,5,Approved
+Female,No,No,1416152,Government Employee,Higher Education,Divorced,House/Apartment,44,34,3,21,8,4,Approved
+Female,No,Yes,1728652,Pensioner,Graduate,Single,House/Apartment,23,15,7,5,5,5,Rejected
+Male,Yes,Yes,672643,Government Employee,Graduate,Widowed,Rented,44,15,2,2,5,6,Rejected
+Female,No,No,1509201,Pensioner,Higher Education,Divorced,With Parents,46,22,6,16,0,6,Approved
+Male,Yes,Yes,406699,Businessman,Post Graduate,Married,With Parents,27,19,8,2,3,4,Rejected
+Female,No,Yes,479254,Businessman,Higher Education,Married,House/Apartment,39,14,3,15,0,5,Approved
+Female,No,Yes,1732723,Pensioner,Higher Education,Single,Rented,62,28,4,12,8,5,Approved
+Female,No,Yes,579184,Working,Graduate,Divorced,Rented,47,24,3,10,0,4,Approved
+Female,Yes,Yes,231126,Government Employee,Post Graduate,Widowed,Rented,57,15,4,1,1,1,Approved
+Female,Yes,No,1121550,Working,Higher Education,Single,Rented,28,21,1,0,4,0,Approved
+Female,Yes,Yes,444147,Businessman,Post Graduate,Widowed,With Parents,60,10,7,21,3,4,Approved
+Male,No,Yes,120639,Government Employee,Post Graduate,Married,With Parents,39,5,4,18,6,3,Approved
+Female,No,No,1953357,Government Employee,High School,Married,House/Apartment,40,4,7,8,7,2,Approved
+Male,No,No,633434,Pensioner,Higher Education,Single,With Parents,34,13,3,8,0,0,Approved
+Female,No,No,1816365,Working,Post Graduate,Widowed,House/Apartment,55,11,1,7,5,0,Approved
+Male,Yes,Yes,1032353,Working,Post Graduate,Married,With Parents,44,34,2,3,3,0,Approved
+Male,No,No,1376599,Government Employee,High School,Married,House/Apartment,23,7,2,9,3,3,Approved
+Female,No,No,1175526,Working,High School,Single,With Parents,50,9,6,22,7,4,Approved
+Female,No,No,891106,Pensioner,Graduate,Married,With Parents,47,19,1,10,3,3,Approved
+Female,Yes,No,1281141,Pensioner,Post Graduate,Married,With Parents,21,30,2,21,2,2,Approved
+Male,Yes,No,428787,Businessman,High School,Single,With Parents,63,30,4,5,7,6,Rejected
+Male,Yes,Yes,780598,Businessman,Graduate,Widowed,House/Apartment,23,8,8,10,5,0,Approved
+Male,No,Yes,1119575,Businessman,Post Graduate,Divorced,With Parents,30,28,4,19,1,1,Approved
+Female,Yes,Yes,899232,Government Employee,High School,Married,Rented,52,1,3,15,6,2,Approved
+Male,No,No,1330944,Pensioner,Higher Education,Single,Rented,32,20,8,11,8,4,Approved
+Female,Yes,Yes,429537,Pensioner,Post Graduate,Divorced,With Parents,63,21,8,20,0,4,Approved
+Male,Yes,No,272063,Government Employee,Graduate,Single,Rented,65,15,7,24,5,1,Approved
+Female,No,Yes,1949349,Pensioner,Graduate,Single,With Parents,25,4,1,5,3,5,Rejected
+Female,No,Yes,214146,Working,Higher Education,Widowed,Rented,29,0,8,5,8,0,Rejected
+Female,No,No,529778,Businessman,Post Graduate,Widowed,Rented,37,27,8,16,7,3,Approved
+Male,No,Yes,425039,Student,Higher Education,Widowed,House/Apartment,34,3,8,1,3,0,Approved
+Female,No,No,1003902,Pensioner,Graduate,Widowed,House/Apartment,27,10,7,7,4,0,Approved
+Female,Yes,Yes,1006450,Working,High School,Married,With Parents,53,33,8,15,5,0,Approved
+Female,No,Yes,1927091,Government Employee,Post Graduate,Widowed,With Parents,25,14,1,0,3,2,Approved
+Male,Yes,No,244762,Pensioner,High School,Married,House/Apartment,38,31,6,23,2,0,Approved
+Male,No,Yes,1050274,Pensioner,Post Graduate,Divorced,With Parents,57,0,1,6,5,3,Approved
+Male,Yes,No,1326483,Businessman,Higher Education,Married,With Parents,56,35,4,5,4,3,Approved
+Male,No,Yes,1152667,Government Employee,Graduate,Single,Rented,63,19,5,8,1,6,Approved
+Female,No,No,967123,Pensioner,High School,Divorced,Rented,56,5,7,14,5,2,Approved
+Male,Yes,Yes,938928,Government Employee,High School,Married,Rented,39,21,4,22,1,4,Approved
+Male,No,No,1461684,Student,Graduate,Single,With Parents,50,14,4,4,3,2,Approved
+Female,No,Yes,637315,Government Employee,Graduate,Married,House/Apartment,28,33,7,10,6,4,Approved
+Female,No,No,440210,Businessman,High School,Single,Rented,61,1,1,10,3,6,Rejected
+Male,Yes,Yes,829546,Working,Post Graduate,Single,With Parents,22,9,2,20,6,3,Approved
+Female,No,Yes,1624712,Student,Higher Education,Single,House/Apartment,21,1,8,0,3,4,Rejected
+Male,Yes,No,1612195,Pensioner,Post Graduate,Widowed,House/Apartment,22,0,2,24,5,6,Rejected
+Female,No,Yes,628338,Pensioner,Post Graduate,Single,Rented,53,13,2,10,2,2,Approved
+Male,Yes,Yes,1194145,Pensioner,Post Graduate,Widowed,With Parents,59,28,2,22,6,0,Approved
+Male,No,No,1040043,Pensioner,High School,Single,Rented,26,20,1,16,6,0,Approved
+Male,Yes,No,1536547,Government Employee,Post Graduate,Divorced,With Parents,24,1,6,7,7,3,Approved
+Male,Yes,No,1349893,Pensioner,High School,Single,With Parents,64,15,6,17,0,6,Approved
+Male,Yes,Yes,928002,Student,Graduate,Single,House/Apartment,45,22,6,14,6,5,Approved
+Male,Yes,Yes,184194,Government Employee,High School,Single,House/Apartment,42,3,3,18,6,5,Rejected
+Female,Yes,No,1639691,Businessman,Graduate,Divorced,House/Apartment,46,30,7,15,3,4,Approved
+Male,No,Yes,1992381,Businessman,Higher Education,Divorced,House/Apartment,45,6,7,23,1,0,Approved
+Female,No,Yes,175029,Student,Higher Education,Single,Rented,31,29,4,13,4,1,Approved
+Female,Yes,No,546039,Working,High School,Single,Rented,63,28,5,19,4,2,Approved
+Female,No,Yes,222106,Businessman,Higher Education,Married,House/Apartment,43,18,5,13,4,2,Approved
+Female,No,No,301478,Pensioner,Higher Education,Divorced,House/Apartment,24,16,1,13,4,6,Rejected
+Female,Yes,Yes,350612,Working,High School,Single,House/Apartment,41,2,5,6,5,0,Rejected
+Female,No,No,1854164,Businessman,Post Graduate,Married,Rented,29,33,6,23,3,0,Approved
+Female,No,No,1984787,Businessman,Graduate,Married,Rented,38,19,8,17,7,3,Approved
+Female,No,No,896533,Student,Graduate,Married,Rented,31,16,6,12,6,5,Approved
+Female,No,No,623420,Government Employee,Graduate,Widowed,House/Apartment,56,19,5,21,7,6,Approved
+Female,No,No,1408766,Student,High School,Widowed,House/Apartment,29,7,2,11,4,5,Approved
+Female,Yes,Yes,586130,Government Employee,High School,Single,With Parents,36,21,1,19,3,5,Approved
+Male,No,Yes,489595,Government Employee,Post Graduate,Married,With Parents,29,12,6,17,6,6,Approved
+Female,No,No,1435886,Working,Post Graduate,Married,House/Apartment,46,12,4,20,3,4,Approved
+Female,Yes,Yes,1675637,Pensioner,Higher Education,Married,Rented,21,14,5,14,4,3,Approved
+Male,No,No,1261198,Working,Higher Education,Divorced,With Parents,53,11,4,2,2,5,Approved
+Male,No,Yes,252331,Government Employee,Higher Education,Widowed,House/Apartment,39,14,4,14,8,1,Approved
+Female,No,Yes,1965759,Pensioner,High School,Single,Rented,30,3,5,20,5,4,Approved
+Male,Yes,No,1202871,Student,High School,Married,House/Apartment,29,10,7,18,2,0,Approved
+Male,No,Yes,120917,Student,Higher Education,Single,Rented,27,11,4,4,5,2,Rejected
+Male,Yes,No,1553680,Pensioner,Higher Education,Divorced,Rented,40,33,6,9,3,0,Approved
+Male,Yes,No,131187,Government Employee,Graduate,Single,Rented,43,10,5,22,2,4,Approved
+Female,Yes,Yes,1266312,Government Employee,Higher Education,Divorced,House/Apartment,42,6,8,3,5,4,Rejected
+Male,Yes,No,134805,Working,Post Graduate,Widowed,Rented,38,22,6,24,1,6,Approved
+Female,Yes,Yes,1951705,Businessman,Graduate,Divorced,Rented,45,16,5,12,6,2,Approved
+Female,No,Yes,1702427,Student,Higher Education,Divorced,Rented,51,14,4,3,2,4,Approved
+Female,No,Yes,607358,Government Employee,Higher Education,Divorced,Rented,57,32,5,7,7,6,Approved
+Female,Yes,No,1161954,Businessman,Higher Education,Divorced,House/Apartment,44,1,2,15,3,3,Approved
+Female,No,No,1546409,Student,High School,Married,Rented,60,18,7,2,8,1,Approved
+Female,No,Yes,836119,Government Employee,Graduate,Single,House/Apartment,60,5,6,24,2,3,Approved
+Male,Yes,Yes,1503648,Government Employee,Graduate,Single,With Parents,46,3,6,21,3,4,Approved
+Male,Yes,No,1650281,Government Employee,Graduate,Married,With Parents,30,2,7,19,0,3,Approved
+Female,Yes,No,604232,Government Employee,Higher Education,Married,House/Apartment,33,1,2,17,3,3,Approved
+Female,Yes,Yes,884244,Businessman,Graduate,Widowed,With Parents,50,9,4,2,5,4,Rejected
+Female,Yes,No,1202311,Student,Graduate,Divorced,Rented,65,16,5,14,1,2,Approved
+Male,Yes,Yes,622231,Pensioner,High School,Widowed,Rented,23,30,5,23,4,6,Approved
+Female,Yes,Yes,1813875,Pensioner,Post Graduate,Widowed,House/Apartment,24,10,5,23,2,5,Approved
+Male,No,Yes,523924,Student,Graduate,Single,Rented,64,4,6,17,8,5,Approved
+Female,No,Yes,449826,Government Employee,High School,Married,With Parents,61,21,8,11,3,0,Approved
+Female,Yes,Yes,272897,Student,Graduate,Single,House/Apartment,41,8,8,16,2,0,Approved
+Male,No,No,758790,Businessman,Higher Education,Divorced,House/Apartment,64,17,1,12,1,0,Approved
+Male,Yes,Yes,272655,Working,High School,Single,Rented,43,18,4,7,0,2,Approved
+Female,Yes,Yes,115276,Businessman,Higher Education,Married,With Parents,54,22,1,21,5,5,Rejected
+Male,No,No,1390361,Government Employee,High School,Single,House/Apartment,47,20,5,0,4,4,Rejected
+Male,No,No,804877,Student,Post Graduate,Married,House/Apartment,48,14,6,21,5,5,Approved
+Female,No,No,1713095,Government Employee,Higher Education,Single,Rented,45,34,1,20,7,2,Approved
+Male,No,No,227946,Government Employee,Higher Education,Married,With Parents,35,14,5,2,2,5,Rejected
+Female,Yes,No,1108955,Businessman,Higher Education,Divorced,Rented,35,7,2,24,4,1,Approved
+Male,Yes,Yes,1803497,Student,High School,Divorced,House/Apartment,42,8,7,19,3,1,Approved
+Male,No,No,111427,Businessman,High School,Widowed,With Parents,34,1,3,11,7,2,Rejected
+Male,No,Yes,1993456,Government Employee,Graduate,Single,House/Apartment,47,19,4,19,4,1,Approved
+Female,Yes,Yes,1736330,Government Employee,Higher Education,Single,House/Apartment,65,17,3,15,3,4,Approved
+Female,Yes,Yes,497788,Government Employee,High School,Divorced,House/Apartment,27,19,5,12,0,4,Approved
+Female,Yes,Yes,670150,Government Employee,Graduate,Single,House/Apartment,34,9,7,3,1,5,Approved
+Female,Yes,Yes,1390813,Student,Graduate,Single,With Parents,22,34,3,23,4,0,Approved
+Male,No,No,401252,Pensioner,High School,Widowed,House/Apartment,25,15,4,7,1,4,Approved
+Male,Yes,No,1848316,Working,Higher Education,Married,With Parents,31,16,2,8,6,3,Approved
+Female,Yes,Yes,1922054,Student,Post Graduate,Widowed,House/Apartment,32,29,5,2,7,4,Rejected
+Female,No,No,1221548,Working,High School,Widowed,House/Apartment,33,35,1,10,5,1,Approved
+Male,Yes,No,1100397,Pensioner,Higher Education,Widowed,Rented,50,35,5,9,2,4,Approved
+Female,No,Yes,410175,Working,Post Graduate,Divorced,House/Apartment,40,31,2,5,1,2,Approved
+Male,No,Yes,855677,Student,Graduate,Widowed,House/Apartment,51,5,1,16,7,0,Approved
+Female,Yes,Yes,340296,Working,Graduate,Single,Rented,55,15,8,10,1,0,Approved
+Female,No,No,1434403,Pensioner,Graduate,Single,Rented,35,31,7,5,8,1,Approved
+Male,Yes,No,157159,Businessman,Post Graduate,Married,Rented,27,16,5,12,4,1,Approved
+Male,Yes,Yes,1390381,Working,Higher Education,Widowed,Rented,63,7,7,11,5,1,Approved
+Male,Yes,No,1942170,Businessman,High School,Divorced,House/Apartment,23,20,8,2,6,0,Approved
+Male,Yes,No,357462,Working,Higher Education,Divorced,Rented,44,14,7,3,0,0,Approved
+Male,No,Yes,1449301,Student,Post Graduate,Widowed,Rented,52,22,8,5,3,5,Rejected
+Male,No,Yes,416113,Working,High School,Single,House/Apartment,25,16,7,20,7,4,Approved
+Male,Yes,No,1163481,Student,Higher Education,Divorced,House/Apartment,50,27,7,15,1,4,Approved
+Female,No,Yes,392684,Student,High School,Divorced,With Parents,57,35,5,24,8,6,Rejected
+Female,No,No,481163,Businessman,Higher Education,Widowed,House/Apartment,55,34,8,0,5,4,Rejected
+Male,Yes,No,1449028,Businessman,Higher Education,Single,Rented,21,0,6,14,1,1,Approved
+Male,Yes,No,1970180,Businessman,High School,Married,Rented,34,19,5,7,0,6,Approved
+Male,Yes,Yes,1753978,Working,High School,Widowed,With Parents,55,18,1,22,8,0,Approved
+Male,Yes,Yes,155544,Government Employee,Post Graduate,Widowed,House/Apartment,40,21,8,1,0,6,Rejected
+Female,No,No,1237078,Working,Higher Education,Single,With Parents,57,29,4,21,4,1,Approved
+Female,No,No,1858137,Student,High School,Married,House/Apartment,21,11,6,1,8,1,Approved
+Female,No,No,748290,Businessman,Higher Education,Widowed,With Parents,22,15,6,24,7,5,Approved
+Female,No,No,992065,Working,Graduate,Divorced,Rented,62,30,2,11,5,0,Approved
+Female,Yes,Yes,316149,Businessman,Post Graduate,Single,With Parents,34,7,6,21,0,4,Approved
+Female,Yes,No,808762,Businessman,Higher Education,Single,With Parents,52,28,8,13,4,6,Approved
+Male,Yes,No,1016705,Pensioner,Graduate,Divorced,House/Apartment,49,2,2,2,5,0,Rejected
+Male,Yes,Yes,134050,Government Employee,High School,Divorced,Rented,61,12,2,17,2,5,Approved
+Male,No,No,1719143,Businessman,Post Graduate,Widowed,House/Apartment,61,8,8,3,5,6,Rejected
+Female,No,No,1214970,Businessman,High School,Divorced,With Parents,37,11,6,5,6,3,Approved
+Male,Yes,No,1380578,Government Employee,Post Graduate,Widowed,With Parents,59,9,6,3,2,2,Approved
+Female,Yes,Yes,778867,Government Employee,Post Graduate,Married,With Parents,55,23,4,11,8,2,Approved
+Male,Yes,Yes,1744519,Working,Graduate,Married,House/Apartment,29,15,8,13,3,4,Approved
+Male,No,Yes,804605,Student,Graduate,Divorced,With Parents,26,30,3,22,8,2,Approved
+Female,Yes,No,1010791,Businessman,Graduate,Divorced,House/Apartment,44,13,2,3,0,0,Approved
+Female,Yes,No,259261,Businessman,Post Graduate,Widowed,Rented,48,16,8,10,3,0,Approved
+Male,No,No,459581,Student,Higher Education,Widowed,Rented,58,4,1,8,0,0,Approved
+Female,Yes,No,1899598,Government Employee,Higher Education,Divorced,With Parents,35,27,3,13,2,1,Approved
+Female,Yes,Yes,1378889,Working,High School,Single,Rented,39,13,2,4,4,6,Rejected
+Male,Yes,No,452735,Pensioner,Higher Education,Divorced,Rented,47,6,7,3,3,0,Approved
+Female,Yes,No,1472228,Businessman,Graduate,Married,Rented,38,2,2,12,4,4,Rejected
+Female,No,No,782248,Working,Graduate,Widowed,House/Apartment,33,24,6,5,3,1,Approved
+Male,No,Yes,689596,Businessman,Post Graduate,Married,With Parents,37,18,1,21,7,1,Approved
+Female,Yes,Yes,533736,Government Employee,Graduate,Divorced,With Parents,55,25,6,16,2,4,Approved
+Female,No,Yes,810226,Businessman,High School,Married,With Parents,37,15,1,0,6,2,Approved
+Male,No,Yes,1627941,Businessman,Higher Education,Widowed,Rented,25,17,4,24,1,3,Approved
+Male,No,Yes,1256283,Student,High School,Married,Rented,64,29,7,9,4,2,Approved
+Male,No,No,1379954,Businessman,Graduate,Divorced,Rented,51,29,7,13,3,5,Approved
+Female,Yes,No,699313,Working,High School,Widowed,With Parents,39,11,4,10,2,0,Approved
+Female,No,No,1454345,Businessman,Higher Education,Divorced,House/Apartment,32,29,6,20,5,6,Approved
+Male,No,No,332802,Student,Graduate,Married,With Parents,59,3,4,23,6,2,Approved
+Female,Yes,No,739542,Working,Post Graduate,Divorced,House/Apartment,53,12,6,18,5,6,Approved
+Female,Yes,No,1596264,Government Employee,Graduate,Married,House/Apartment,45,5,1,16,2,3,Approved
+Male,Yes,No,1751757,Businessman,Graduate,Widowed,With Parents,62,18,4,21,1,6,Approved
+Female,Yes,No,1482020,Businessman,Graduate,Single,House/Apartment,58,17,4,12,1,1,Approved
+Female,Yes,No,1249049,Pensioner,Graduate,Widowed,Rented,57,2,1,7,1,4,Approved
+Female,Yes,Yes,236804,Pensioner,Post Graduate,Single,With Parents,48,3,3,22,0,5,Approved
+Female,No,No,824142,Student,Post Graduate,Divorced,House/Apartment,57,27,4,8,8,3,Approved
+Female,No,Yes,110837,Student,High School,Widowed,Rented,39,10,2,8,3,3,Approved
+Female,Yes,No,1537128,Pensioner,Higher Education,Divorced,House/Apartment,34,14,6,15,5,1,Approved
+Female,No,Yes,666732,Government Employee,High School,Married,House/Apartment,43,35,8,23,1,3,Approved
+Male,Yes,No,295099,Working,High School,Single,House/Apartment,46,10,2,20,1,4,Approved
+Female,No,Yes,1323153,Pensioner,Graduate,Widowed,Rented,38,4,8,24,7,2,Approved
+Male,No,No,1781939,Government Employee,Higher Education,Widowed,House/Apartment,25,10,6,23,5,4,Approved
+Male,No,Yes,306393,Student,Higher Education,Widowed,Rented,48,3,8,15,8,5,Rejected
+Female,Yes,No,1305905,Working,Graduate,Married,Rented,50,18,1,5,2,1,Approved
+Male,Yes,Yes,1608424,Pensioner,Graduate,Divorced,With Parents,56,2,3,10,7,3,Approved
+Female,No,No,1482065,Government Employee,Post Graduate,Married,With Parents,62,31,6,23,3,2,Approved
+Female,Yes,Yes,1637417,Working,Graduate,Divorced,With Parents,48,18,5,24,0,4,Approved
+Female,No,No,533938,Government Employee,High School,Widowed,House/Apartment,52,0,1,13,3,1,Approved
+Female,No,No,189720,Pensioner,Graduate,Single,Rented,57,26,6,10,2,0,Approved
+Male,Yes,Yes,1488035,Working,Graduate,Divorced,With Parents,38,28,4,16,7,6,Approved
+Female,No,No,829028,Student,Post Graduate,Widowed,With Parents,61,13,6,13,8,2,Approved
+Female,No,Yes,517856,Businessman,High School,Married,Rented,34,7,7,18,5,4,Approved
+Male,No,No,200737,Student,Graduate,Divorced,Rented,49,33,8,7,4,1,Approved
+Male,Yes,No,425569,Businessman,High School,Divorced,House/Apartment,23,23,4,0,2,0,Approved
+Male,Yes,No,969812,Working,High School,Divorced,House/Apartment,27,5,4,9,0,5,Approved
+Female,No,No,1424698,Businessman,Graduate,Divorced,Rented,48,3,8,1,2,2,Approved
+Female,Yes,Yes,1373973,Government Employee,High School,Widowed,With Parents,44,12,3,19,6,6,Approved
+Female,Yes,No,682057,Businessman,High School,Married,Rented,31,5,1,13,5,6,Approved
+Female,Yes,Yes,365640,Government Employee,High School,Divorced,Rented,49,33,4,14,2,5,Approved
+Female,Yes,Yes,1701416,Working,Post Graduate,Widowed,Rented,61,32,6,23,0,2,Approved
+Female,Yes,No,1321389,Working,Graduate,Widowed,With Parents,45,7,7,1,4,3,Approved
+Female,Yes,Yes,1213624,Pensioner,Post Graduate,Divorced,House/Apartment,28,10,5,0,7,0,Approved
+Male,Yes,No,1233738,Pensioner,Higher Education,Divorced,With Parents,58,20,2,8,5,0,Approved
+Female,No,Yes,1698967,Working,High School,Divorced,With Parents,54,4,6,7,7,3,Approved
+Male,No,No,491873,Student,Post Graduate,Divorced,Rented,33,19,8,19,1,3,Approved
+Male,No,No,1786870,Working,High School,Divorced,House/Apartment,23,19,2,5,3,0,Approved
+Male,No,Yes,366102,Pensioner,High School,Divorced,With Parents,37,30,5,24,6,0,Approved
+Female,No,Yes,1972819,Government Employee,Higher Education,Single,With Parents,44,15,1,0,4,6,Rejected
+Male,Yes,Yes,369498,Government Employee,High School,Single,House/Apartment,61,31,2,7,5,4,Rejected
+Male,Yes,No,1336271,Pensioner,Post Graduate,Single,House/Apartment,55,12,6,11,7,1,Approved
+Female,No,No,1460197,Businessman,Graduate,Single,With Parents,57,33,5,1,7,0,Approved
+Female,Yes,Yes,1595610,Student,Graduate,Widowed,With Parents,39,16,1,17,7,0,Approved
+Female,No,No,491082,Pensioner,High School,Married,With Parents,44,1,5,4,6,0,Rejected
+Female,No,No,657771,Student,High School,Widowed,House/Apartment,40,20,7,12,5,3,Approved
+Female,No,No,348057,Working,Higher Education,Single,With Parents,29,10,2,22,0,1,Approved
+Male,Yes,No,1686952,Government Employee,Graduate,Divorced,Rented,37,27,3,3,6,4,Rejected
+Male,Yes,Yes,477389,Student,Higher Education,Single,With Parents,25,5,6,5,3,4,Rejected
+Male,Yes,Yes,613477,Working,High School,Single,Rented,49,22,4,20,6,0,Approved
+Female,No,Yes,893456,Student,Post Graduate,Widowed,With Parents,55,4,2,19,2,1,Approved
+Female,No,No,1074428,Pensioner,High School,Single,Rented,65,0,2,24,7,3,Approved
+Male,Yes,Yes,218285,Businessman,Higher Education,Married,Rented,61,21,2,2,1,5,Rejected
+Female,No,No,798136,Businessman,Higher Education,Divorced,Rented,59,30,6,1,6,6,Rejected
+Female,No,No,452363,Government Employee,Graduate,Widowed,With Parents,28,10,4,13,6,4,Approved
+Male,Yes,No,1118063,Working,Graduate,Divorced,With Parents,40,24,7,22,5,6,Approved
+Male,No,Yes,1880999,Businessman,Post Graduate,Divorced,House/Apartment,64,32,3,7,8,4,Approved
+Female,No,No,1633173,Businessman,Graduate,Married,House/Apartment,51,20,4,21,6,1,Approved
+Female,No,No,966820,Working,High School,Single,House/Apartment,22,5,1,0,1,3,Approved
+Male,No,No,1032028,Businessman,Higher Education,Married,House/Apartment,33,22,8,8,6,0,Approved
+Male,No,No,206592,Pensioner,High School,Single,House/Apartment,37,35,4,15,8,0,Approved
+Male,Yes,Yes,759573,Student,High School,Divorced,With Parents,27,6,2,22,1,5,Approved
+Female,No,No,164872,Working,Graduate,Divorced,House/Apartment,48,34,7,16,1,6,Approved
+Female,No,No,668605,Businessman,Graduate,Single,House/Apartment,57,11,8,1,5,3,Approved
+Male,Yes,No,1024464,Businessman,Graduate,Widowed,With Parents,51,16,1,9,1,5,Approved
+Female,Yes,Yes,434152,Working,Graduate,Married,With Parents,52,29,4,10,1,2,Approved
+Female,No,Yes,1768664,Student,High School,Divorced,With Parents,53,25,3,8,7,1,Approved
+Male,No,No,1678576,Working,High School,Married,With Parents,43,22,8,19,1,2,Approved
+Female,No,No,1213804,Government Employee,Higher Education,Divorced,House/Apartment,52,24,1,8,5,1,Approved
+Male,No,No,742894,Businessman,Higher Education,Single,House/Apartment,45,6,1,22,0,6,Approved
+Male,Yes,Yes,1424347,Student,Higher Education,Married,House/Apartment,57,8,6,20,6,6,Approved
+Female,No,No,1154194,Student,High School,Widowed,House/Apartment,29,4,4,5,0,1,Approved
+Female,Yes,Yes,1665292,Working,Higher Education,Single,Rented,22,7,4,14,4,5,Approved
+Female,Yes,No,493697,Businessman,Post Graduate,Widowed,Rented,25,26,3,21,8,4,Approved
+Female,No,No,183370,Working,Post Graduate,Single,Rented,35,0,1,13,1,4,Rejected
+Male,Yes,Yes,1570926,Working,Post Graduate,Married,With Parents,23,11,3,6,6,2,Approved
+Male,Yes,No,1513163,Student,High School,Married,House/Apartment,52,14,5,2,4,0,Approved
+Male,No,Yes,656719,Businessman,Post Graduate,Divorced,House/Apartment,34,14,2,9,1,3,Approved
+Female,No,No,1206522,Pensioner,Higher Education,Widowed,House/Apartment,37,35,3,23,4,5,Approved
+Female,No,Yes,412162,Student,High School,Divorced,Rented,38,14,3,15,1,5,Approved
+Male,Yes,No,1113003,Pensioner,High School,Divorced,House/Apartment,38,27,5,21,0,2,Approved
+Male,Yes,No,919780,Pensioner,Graduate,Single,House/Apartment,52,8,5,1,2,2,Approved
+Male,No,No,295910,Government Employee,High School,Single,Rented,29,12,2,12,7,2,Approved
+Female,Yes,Yes,353813,Student,Higher Education,Single,With Parents,30,32,3,14,4,3,Approved
+Male,Yes,Yes,1148044,Working,Higher Education,Single,House/Apartment,48,16,3,24,6,5,Approved
+Male,No,No,1956802,Working,High School,Single,With Parents,24,8,5,21,2,6,Approved
+Female,No,Yes,687561,Businessman,High School,Widowed,House/Apartment,40,31,7,10,4,2,Approved
+Female,No,No,1678179,Businessman,Post Graduate,Widowed,House/Apartment,29,34,4,10,3,5,Approved
+Male,No,Yes,1256900,Government Employee,Graduate,Single,Rented,63,16,4,5,2,0,Approved
+Female,No,Yes,237231,Student,High School,Single,House/Apartment,44,10,3,20,4,5,Rejected
+Male,No,Yes,1106373,Working,Post Graduate,Single,With Parents,27,33,6,24,6,4,Approved
+Female,No,No,1187499,Pensioner,Higher Education,Married,Rented,53,18,8,7,5,3,Approved
+Female,Yes,No,124411,Student,Higher Education,Single,Rented,43,18,6,2,1,4,Rejected
+Female,Yes,No,656684,Businessman,High School,Divorced,With Parents,55,30,4,10,8,5,Approved
+Female,Yes,Yes,1042574,Student,Higher Education,Divorced,House/Apartment,48,17,5,17,7,0,Approved
+Female,No,No,872190,Pensioner,Graduate,Divorced,House/Apartment,26,2,8,9,7,4,Rejected
+Male,Yes,Yes,1900632,Businessman,Higher Education,Single,House/Apartment,39,30,7,20,3,2,Approved
+Female,Yes,No,1547153,Businessman,Graduate,Divorced,Rented,49,20,5,21,0,4,Approved
+Female,Yes,No,1665770,Working,Higher Education,Married,House/Apartment,57,25,8,20,2,3,Approved
+Female,No,Yes,606658,Businessman,Graduate,Widowed,Rented,47,17,1,24,3,3,Approved
+Female,No,No,1410903,Businessman,High School,Married,Rented,38,6,3,1,1,2,Approved
+Female,Yes,No,1883406,Working,Higher Education,Married,With Parents,45,17,7,18,1,4,Approved
+Male,No,No,656888,Businessman,Graduate,Married,Rented,57,12,2,12,0,4,Approved
+Male,Yes,No,1906669,Student,High School,Widowed,House/Apartment,62,5,3,4,6,3,Approved
+Male,No,Yes,254096,Businessman,Post Graduate,Divorced,Rented,37,7,2,8,1,6,Approved
+Male,Yes,Yes,326303,Businessman,Post Graduate,Divorced,House/Apartment,54,19,4,4,1,0,Approved
+Female,Yes,Yes,1882291,Working,High School,Divorced,With Parents,34,2,1,19,3,4,Rejected
+Female,Yes,No,1962397,Businessman,Post Graduate,Divorced,House/Apartment,53,18,6,13,6,1,Approved
+Female,Yes,No,877905,Government Employee,High School,Married,Rented,50,23,4,14,8,4,Approved
+Male,Yes,Yes,1160510,Government Employee,Graduate,Widowed,With Parents,36,9,2,13,5,2,Approved
+Female,Yes,No,609009,Government Employee,High School,Widowed,Rented,51,27,1,8,6,5,Approved
+Male,Yes,No,1597586,Businessman,High School,Divorced,Rented,63,9,1,14,3,0,Approved
+Female,No,No,1623971,Businessman,Higher Education,Divorced,With Parents,28,22,4,3,5,1,Approved
+Female,Yes,No,1214469,Student,Post Graduate,Widowed,House/Apartment,54,27,7,23,2,1,Approved
+Male,Yes,Yes,1094867,Government Employee,Graduate,Single,House/Apartment,57,14,8,10,7,0,Approved
+Male,Yes,Yes,1979390,Pensioner,Graduate,Widowed,With Parents,47,2,3,4,2,4,Rejected
+Male,Yes,Yes,1328867,Working,Graduate,Single,House/Apartment,34,24,7,4,7,0,Approved
+Female,No,No,780160,Businessman,High School,Widowed,Rented,54,20,4,10,4,0,Approved
+Female,Yes,No,428534,Government Employee,High School,Married,Rented,35,4,7,17,2,3,Approved
+Male,No,Yes,875115,Businessman,Graduate,Divorced,Rented,42,28,1,9,2,2,Approved
+Female,Yes,Yes,1024331,Working,Higher Education,Single,Rented,47,9,2,6,4,2,Approved
+Female,No,Yes,1272525,Pensioner,Graduate,Widowed,With Parents,36,29,7,17,4,6,Approved
+Male,Yes,Yes,886675,Student,High School,Single,Rented,58,33,8,7,8,0,Approved
+Female,No,No,1711112,Businessman,Graduate,Widowed,House/Apartment,34,23,2,14,6,2,Approved
+Male,Yes,Yes,664072,Pensioner,Graduate,Widowed,Rented,51,27,2,10,6,5,Approved
+Female,Yes,Yes,1012285,Student,Higher Education,Widowed,House/Apartment,64,3,7,24,7,4,Approved
+Female,Yes,No,844157,Government Employee,Post Graduate,Divorced,With Parents,26,22,3,1,1,5,Approved
+Male,No,No,1798129,Working,Higher Education,Single,Rented,39,13,4,14,4,6,Approved
+Male,Yes,No,1496151,Government Employee,High School,Married,House/Apartment,46,8,2,8,7,1,Approved
+Female,Yes,Yes,815306,Pensioner,Higher Education,Widowed,House/Apartment,26,26,7,10,0,2,Approved
+Female,No,No,252252,Businessman,High School,Married,Rented,31,29,6,22,7,4,Rejected
+Female,Yes,No,651122,Government Employee,Post Graduate,Widowed,House/Apartment,65,26,8,0,3,6,Rejected
+Female,No,Yes,922341,Pensioner,Graduate,Divorced,House/Apartment,45,24,5,13,7,4,Approved
+Male,Yes,Yes,1431905,Working,Graduate,Divorced,House/Apartment,44,20,3,17,4,5,Approved
+Female,Yes,No,141639,Businessman,Post Graduate,Widowed,House/Apartment,26,32,7,18,0,1,Approved
+Female,No,Yes,1550824,Working,Post Graduate,Single,With Parents,55,27,8,10,2,4,Approved
+Female,No,No,765976,Businessman,Graduate,Single,Rented,46,9,6,5,2,3,Approved
+Male,No,Yes,300170,Government Employee,Higher Education,Single,Rented,44,23,8,11,2,3,Approved
+Male,Yes,Yes,1231147,Businessman,High School,Divorced,With Parents,65,11,2,4,8,2,Approved
+Male,Yes,No,610439,Pensioner,Higher Education,Single,With Parents,30,26,4,23,1,4,Approved
+Female,Yes,Yes,1496514,Student,Post Graduate,Widowed,Rented,33,16,2,9,2,1,Approved
+Male,No,No,845920,Working,Graduate,Single,House/Apartment,46,19,2,0,5,1,Approved
+Male,No,No,1437222,Student,Graduate,Divorced,House/Apartment,51,32,6,8,3,6,Approved
+Female,No,No,1002384,Government Employee,Graduate,Widowed,Rented,65,12,6,13,5,3,Approved
+Female,No,Yes,486886,Government Employee,Higher Education,Widowed,House/Apartment,54,25,5,17,5,2,Approved
+Male,Yes,Yes,1413759,Student,Post Graduate,Divorced,House/Apartment,25,3,5,20,4,3,Approved
+Male,Yes,No,862764,Working,Post Graduate,Married,Rented,61,26,5,24,8,2,Approved
+Male,No,No,177845,Pensioner,High School,Widowed,House/Apartment,25,24,5,18,0,6,Approved
+Female,Yes,No,1612923,Government Employee,Higher Education,Married,Rented,24,14,8,19,0,0,Approved
+Male,No,Yes,1269958,Government Employee,Higher Education,Married,With Parents,30,12,2,22,2,2,Approved
+Female,Yes,No,748511,Working,Graduate,Married,Rented,22,34,8,14,6,0,Approved
+Female,Yes,No,952714,Government Employee,Post Graduate,Single,With Parents,51,17,1,9,3,5,Approved
+Male,No,No,174630,Working,High School,Single,House/Apartment,36,18,6,18,6,6,Rejected
+Male,No,Yes,1769114,Government Employee,Post Graduate,Single,House/Apartment,45,15,2,0,1,2,Approved
+Male,No,No,296067,Pensioner,Graduate,Single,House/Apartment,43,28,3,8,1,1,Approved
+Male,Yes,No,250917,Government Employee,Post Graduate,Widowed,With Parents,28,16,3,15,1,1,Approved
+Female,Yes,No,112597,Pensioner,Graduate,Widowed,House/Apartment,61,29,8,12,6,0,Approved
+Male,Yes,Yes,1867743,Working,Graduate,Widowed,House/Apartment,54,2,5,18,3,3,Approved
+Male,Yes,No,1331502,Pensioner,High School,Divorced,With Parents,49,20,2,17,7,0,Approved
+Male,No,No,1937319,Pensioner,Graduate,Divorced,Rented,38,34,2,12,8,1,Approved
+Male,No,Yes,408816,Government Employee,Higher Education,Single,With Parents,47,25,5,20,2,5,Approved
+Male,Yes,Yes,1265158,Pensioner,Graduate,Widowed,Rented,64,11,6,21,0,5,Approved
+Female,No,Yes,1879369,Student,High School,Divorced,With Parents,60,17,5,7,0,4,Approved
+Female,No,Yes,1766259,Pensioner,High School,Single,Rented,37,1,6,1,4,5,Rejected
+Female,No,Yes,1252599,Working,Graduate,Single,With Parents,28,10,4,7,3,2,Approved
+Female,No,No,1056575,Government Employee,Graduate,Married,House/Apartment,64,30,5,23,7,5,Approved
+Female,No,Yes,824725,Student,Post Graduate,Married,House/Apartment,49,28,2,19,5,5,Approved
+Female,Yes,Yes,188235,Government Employee,Post Graduate,Divorced,With Parents,41,14,6,22,4,1,Approved
+Female,No,No,1298392,Pensioner,Higher Education,Widowed,With Parents,58,26,4,5,5,2,Approved
+Female,No,Yes,631937,Government Employee,Higher Education,Married,House/Apartment,40,1,5,19,6,3,Approved
+Male,No,No,814017,Businessman,Post Graduate,Divorced,With Parents,25,8,5,3,6,0,Approved
+Male,No,No,302656,Pensioner,Post Graduate,Married,House/Apartment,51,30,1,24,4,2,Approved
+Male,Yes,Yes,689849,Working,Post Graduate,Married,Rented,30,16,5,11,1,3,Approved
+Male,No,Yes,1777926,Government Employee,Graduate,Divorced,With Parents,63,35,6,2,5,5,Rejected
+Male,No,No,130788,Working,Higher Education,Married,Rented,53,4,6,11,8,6,Rejected
+Female,No,Yes,1683419,Working,Graduate,Married,House/Apartment,28,18,7,2,6,2,Approved
+Female,Yes,No,1283800,Pensioner,Graduate,Divorced,With Parents,58,19,4,11,5,0,Approved
+Female,No,No,103271,Businessman,High School,Widowed,House/Apartment,58,0,4,0,3,2,Rejected
+Female,Yes,Yes,394776,Working,Graduate,Married,House/Apartment,40,4,8,24,3,5,Rejected
+Female,No,Yes,617320,Government Employee,Graduate,Divorced,House/Apartment,62,12,5,24,5,1,Approved
+Male,Yes,No,688956,Businessman,Graduate,Single,House/Apartment,42,24,3,8,5,6,Approved
+Male,No,Yes,1243535,Government Employee,High School,Single,With Parents,65,12,5,14,1,5,Approved
+Female,Yes,No,885188,Pensioner,Higher Education,Widowed,Rented,22,25,6,3,5,4,Rejected
+Female,No,No,1684566,Government Employee,Post Graduate,Widowed,House/Apartment,33,19,3,3,0,0,Approved
+Male,No,Yes,1078511,Government Employee,High School,Widowed,With Parents,29,10,3,22,4,0,Approved
+Male,No,Yes,120118,Government Employee,Higher Education,Divorced,With Parents,31,13,3,10,6,6,Rejected
+Female,Yes,Yes,521436,Pensioner,Graduate,Divorced,House/Apartment,37,35,5,20,7,2,Approved
+Male,No,Yes,1857744,Working,High School,Single,House/Apartment,41,10,1,18,5,3,Approved
+Female,No,Yes,1426875,Student,Graduate,Divorced,House/Apartment,38,20,8,14,0,6,Approved
+Male,No,No,582580,Pensioner,Post Graduate,Single,Rented,57,17,7,20,4,5,Approved
+Female,No,No,466372,Government Employee,Graduate,Single,Rented,22,22,1,16,0,3,Approved
+Female,Yes,Yes,1588295,Student,Post Graduate,Widowed,House/Apartment,29,11,1,7,6,3,Approved
+Female,Yes,Yes,1221226,Working,High School,Widowed,House/Apartment,55,20,5,6,3,4,Approved
+Male,No,Yes,391705,Student,High School,Single,With Parents,53,16,2,13,4,3,Approved
+Female,No,No,1112538,Student,Higher Education,Married,Rented,26,16,8,21,8,1,Approved
+Male,No,Yes,1644188,Government Employee,High School,Single,With Parents,32,9,6,6,2,4,Approved
+Male,Yes,Yes,1441354,Student,Higher Education,Widowed,House/Apartment,29,30,3,12,8,5,Approved
+Female,Yes,Yes,237480,Pensioner,Graduate,Divorced,House/Apartment,54,24,3,7,7,5,Rejected
+Male,Yes,Yes,666610,Businessman,Higher Education,Divorced,With Parents,39,35,1,18,7,5,Approved
+Male,Yes,No,179034,Businessman,High School,Single,Rented,22,34,4,22,2,2,Approved
+Female,No,Yes,1271353,Businessman,Graduate,Widowed,Rented,59,21,2,21,3,6,Approved
+Male,No,Yes,1072494,Student,Higher Education,Widowed,With Parents,30,18,6,23,4,5,Approved
+Female,Yes,Yes,658899,Student,Graduate,Married,Rented,54,32,3,18,0,6,Approved
+Male,Yes,Yes,329079,Pensioner,Post Graduate,Widowed,With Parents,60,33,5,13,7,6,Rejected
+Female,No,No,1923776,Government Employee,Post Graduate,Divorced,Rented,36,35,8,23,4,6,Approved
+Female,Yes,No,1362424,Businessman,High School,Single,House/Apartment,42,23,3,9,1,5,Approved
+Male,No,No,1946227,Student,High School,Single,Rented,55,5,6,12,8,1,Approved
+Female,No,Yes,1043377,Student,Graduate,Single,With Parents,26,26,5,23,1,5,Approved
+Male,Yes,No,753041,Working,High School,Divorced,With Parents,47,33,2,13,6,0,Approved
+Female,Yes,No,509972,Pensioner,Graduate,Divorced,House/Apartment,60,0,8,22,6,2,Approved
+Female,No,Yes,1341652,Student,Post Graduate,Divorced,Rented,59,29,3,14,2,2,Approved
+Female,Yes,No,1901514,Pensioner,High School,Single,Rented,61,23,8,19,7,3,Approved
+Female,No,Yes,657823,Student,High School,Divorced,Rented,56,11,2,18,8,1,Approved
+Female,Yes,No,577012,Working,Higher Education,Divorced,Rented,60,9,6,8,5,3,Approved
+Female,Yes,Yes,601569,Businessman,Post Graduate,Single,With Parents,47,16,4,15,0,6,Approved
+Male,No,No,1000880,Government Employee,High School,Single,Rented,34,11,4,12,0,2,Approved
+Female,No,Yes,237115,Businessman,High School,Single,Rented,62,11,8,4,3,1,Rejected
+Female,Yes,Yes,1407964,Government Employee,Post Graduate,Single,House/Apartment,41,22,8,12,5,0,Approved
+Male,Yes,No,1650913,Businessman,Graduate,Widowed,Rented,63,27,8,10,1,5,Approved
+Female,No,Yes,1047853,Student,High School,Single,Rented,58,0,3,22,5,6,Rejected
+Male,No,No,519280,Working,Post Graduate,Widowed,Rented,31,0,3,22,8,0,Approved
+Male,Yes,Yes,711222,Government Employee,High School,Divorced,House/Apartment,45,17,8,4,0,2,Approved
+Female,No,Yes,451781,Student,High School,Divorced,House/Apartment,61,6,7,3,1,3,Approved
+Male,No,No,645491,Pensioner,Post Graduate,Married,With Parents,31,15,2,18,3,1,Approved
+Female,Yes,No,930275,Government Employee,Graduate,Single,With Parents,23,4,8,11,7,4,Approved
+Male,Yes,No,1504341,Student,Graduate,Widowed,Rented,37,28,4,0,7,6,Rejected
+Male,No,Yes,775100,Businessman,Graduate,Widowed,House/Apartment,60,13,8,22,5,4,Approved
+Male,No,No,1781050,Student,High School,Single,House/Apartment,42,6,3,23,6,5,Approved
+Male,No,Yes,1546697,Student,Graduate,Widowed,House/Apartment,32,31,2,9,4,3,Approved
+Male,No,No,1317189,Student,Higher Education,Single,Rented,50,26,2,5,7,2,Approved
+Female,Yes,Yes,1668031,Working,Graduate,Widowed,House/Apartment,28,35,1,19,4,5,Approved
+Male,No,No,495560,Businessman,High School,Widowed,With Parents,38,18,3,1,5,3,Approved
+Male,Yes,No,667364,Pensioner,High School,Divorced,With Parents,60,2,1,22,5,6,Rejected
+Female,Yes,Yes,1830624,Student,Post Graduate,Single,With Parents,56,15,2,16,5,3,Approved
+Female,No,Yes,1891900,Working,Higher Education,Married,With Parents,52,20,5,11,0,4,Approved
+Male,Yes,Yes,1196758,Working,High School,Married,With Parents,54,0,8,18,6,4,Rejected
+Male,Yes,Yes,288384,Pensioner,High School,Single,House/Apartment,35,29,2,18,7,2,Approved
+Male,No,No,528223,Businessman,Graduate,Widowed,House/Apartment,21,15,6,4,4,6,Rejected
+Male,Yes,No,847846,Government Employee,Higher Education,Widowed,With Parents,27,15,2,4,6,4,Rejected
+Female,Yes,Yes,773710,Businessman,High School,Divorced,Rented,60,0,1,20,5,3,Approved
+Male,Yes,No,1927189,Government Employee,Post Graduate,Widowed,House/Apartment,38,6,4,3,2,1,Approved
+Male,Yes,Yes,101302,Student,Higher Education,Single,With Parents,24,26,3,5,3,2,Rejected
+Female,No,Yes,411355,Businessman,Post Graduate,Widowed,Rented,33,24,5,19,3,0,Approved
+Female,Yes,Yes,289229,Government Employee,Post Graduate,Divorced,Rented,63,31,6,7,4,1,Approved
+Female,No,No,245106,Businessman,Post Graduate,Divorced,House/Apartment,51,21,2,5,7,6,Rejected
+Male,Yes,No,1610691,Pensioner,Higher Education,Married,With Parents,32,27,3,11,8,0,Approved
+Female,Yes,No,1099418,Student,Graduate,Married,House/Apartment,50,34,6,16,2,0,Approved
+Female,No,Yes,307323,Businessman,High School,Single,Rented,54,35,6,13,1,2,Approved
+Male,Yes,Yes,961024,Government Employee,High School,Married,With Parents,36,32,3,12,0,5,Approved
+Female,Yes,Yes,1920935,Pensioner,Graduate,Divorced,With Parents,21,20,4,6,6,2,Approved
+Male,No,No,892111,Businessman,Post Graduate,Widowed,House/Apartment,58,5,1,17,2,5,Approved
+Male,Yes,No,1563211,Student,Post Graduate,Widowed,House/Apartment,42,26,6,22,3,3,Approved
+Male,No,Yes,1800102,Working,High School,Married,With Parents,30,16,8,19,0,1,Approved
+Female,Yes,Yes,261780,Businessman,Post Graduate,Divorced,House/Apartment,40,29,3,10,1,1,Approved
+Female,No,Yes,416397,Working,Graduate,Divorced,With Parents,38,7,5,2,8,4,Rejected
+Female,No,Yes,1277439,Pensioner,Post Graduate,Widowed,With Parents,57,34,6,22,3,1,Approved
+Female,Yes,No,514720,Government Employee,Higher Education,Single,With Parents,54,29,8,18,1,0,Approved
+Female,No,Yes,1528226,Pensioner,Graduate,Widowed,House/Apartment,31,23,6,0,2,2,Approved
+Female,Yes,No,1122498,Pensioner,Post Graduate,Married,With Parents,34,16,4,20,4,3,Approved
+Female,No,Yes,384815,Working,Graduate,Single,With Parents,62,33,6,15,7,2,Approved
+Female,No,Yes,1355392,Working,Graduate,Single,With Parents,32,5,6,23,4,2,Approved
+Female,No,No,1992533,Pensioner,High School,Divorced,With Parents,58,1,4,22,0,3,Approved
+Female,No,No,995073,Student,Post Graduate,Widowed,Rented,36,6,3,18,5,3,Approved
+Male,Yes,Yes,1238367,Student,Graduate,Divorced,Rented,21,10,6,10,0,1,Approved
+Female,Yes,No,958893,Businessman,Post Graduate,Married,Rented,21,35,3,11,3,6,Approved
+Male,No,Yes,820929,Government Employee,Graduate,Married,House/Apartment,38,27,2,8,0,5,Approved
+Female,Yes,No,1214006,Working,Graduate,Divorced,Rented,24,15,2,2,0,0,Approved
+Male,Yes,No,1626449,Student,Higher Education,Married,With Parents,50,24,7,5,8,2,Approved
+Male,No,No,451425,Businessman,Graduate,Single,With Parents,29,26,3,24,6,2,Approved
+Female,Yes,Yes,970029,Businessman,Higher Education,Divorced,Rented,21,17,4,17,1,3,Approved
+Female,No,Yes,1096934,Businessman,High School,Single,House/Apartment,46,23,3,19,6,6,Approved
+Female,Yes,No,1758141,Student,High School,Married,Rented,32,26,3,9,1,0,Approved
+Female,No,Yes,636280,Pensioner,Graduate,Married,House/Apartment,41,19,2,23,1,5,Approved
+Female,Yes,No,572177,Student,High School,Single,Rented,43,29,7,11,3,6,Approved
+Male,No,Yes,496244,Working,Post Graduate,Widowed,With Parents,44,5,8,10,5,4,Approved
+Female,No,Yes,1679595,Working,Higher Education,Divorced,Rented,43,27,6,15,3,5,Approved
+Male,No,Yes,865793,Government Employee,Post Graduate,Widowed,Rented,29,31,6,14,0,3,Approved
+Male,No,Yes,153891,Working,High School,Married,Rented,27,23,3,7,1,5,Approved
+Male,No,Yes,498720,Student,Higher Education,Single,House/Apartment,36,18,6,0,6,6,Rejected
+Female,No,Yes,459884,Businessman,Higher Education,Single,Rented,35,13,7,7,2,1,Approved
+Male,Yes,Yes,1647718,Government Employee,Graduate,Divorced,House/Apartment,42,32,4,0,4,1,Approved
+Female,No,No,955813,Pensioner,Higher Education,Widowed,House/Apartment,57,6,6,20,0,0,Approved
+Male,No,No,128412,Student,Graduate,Single,Rented,60,22,6,14,6,3,Approved
+Male,Yes,Yes,1543238,Student,Post Graduate,Married,Rented,65,8,5,10,1,4,Approved
+Male,No,Yes,1991953,Pensioner,Graduate,Married,With Parents,42,33,5,2,5,5,Rejected
+Male,Yes,No,161174,Student,Post Graduate,Single,With Parents,52,9,7,20,6,2,Approved
+Female,Yes,Yes,1221611,Government Employee,Post Graduate,Widowed,With Parents,55,31,4,13,1,6,Approved
+Female,No,No,1801323,Working,Graduate,Married,With Parents,27,2,4,3,1,0,Approved
+Female,Yes,No,1896601,Pensioner,High School,Widowed,With Parents,45,17,3,24,7,0,Approved
+Male,No,No,1017962,Government Employee,Higher Education,Divorced,Rented,30,3,7,3,0,3,Approved
+Male,No,Yes,1440454,Pensioner,Higher Education,Widowed,House/Apartment,53,4,1,22,1,3,Approved
+Female,Yes,Yes,461433,Businessman,Graduate,Single,With Parents,33,25,7,17,2,0,Approved
+Female,Yes,Yes,1499001,Government Employee,Graduate,Divorced,With Parents,27,29,8,19,8,1,Approved
+Male,Yes,No,907687,Student,High School,Divorced,House/Apartment,43,9,6,16,6,5,Approved
+Female,No,No,266432,Pensioner,Post Graduate,Married,With Parents,27,3,3,15,2,3,Approved
+Male,No,No,1001866,Student,Graduate,Single,House/Apartment,34,35,8,4,5,3,Approved
+Male,Yes,Yes,851105,Student,Post Graduate,Single,With Parents,50,10,5,13,6,4,Approved
+Female,No,No,899853,Businessman,Graduate,Widowed,With Parents,33,28,1,21,6,3,Approved
+Female,No,No,1756531,Pensioner,High School,Widowed,Rented,55,11,3,15,7,6,Approved
+Male,No,Yes,349555,Businessman,Post Graduate,Married,House/Apartment,32,32,5,21,5,2,Approved
+Male,No,Yes,1630900,Pensioner,Post Graduate,Divorced,House/Apartment,36,12,2,0,5,5,Rejected
+Female,No,Yes,1614339,Pensioner,Higher Education,Divorced,House/Apartment,42,23,6,24,0,2,Approved
+Male,Yes,No,1168772,Businessman,Graduate,Single,Rented,30,35,6,18,0,4,Approved
+Female,Yes,Yes,1160218,Pensioner,High School,Married,House/Apartment,25,13,3,15,5,5,Approved
+Female,Yes,Yes,867925,Pensioner,High School,Divorced,Rented,37,9,3,22,5,5,Approved
+Female,Yes,Yes,646475,Working,Higher Education,Single,House/Apartment,34,11,1,12,1,0,Approved
+Male,Yes,No,1372613,Pensioner,High School,Divorced,House/Apartment,50,18,2,8,0,4,Approved
+Male,No,No,1841529,Pensioner,Post Graduate,Widowed,House/Apartment,22,23,4,2,8,1,Approved
+Male,Yes,Yes,1362032,Working,Graduate,Widowed,Rented,28,24,2,12,3,4,Approved
+Male,No,No,342335,Student,Post Graduate,Divorced,House/Apartment,40,19,7,3,7,6,Rejected
+Female,No,Yes,1336265,Working,Post Graduate,Married,With Parents,65,29,3,8,1,1,Approved
+Male,No,No,1651034,Student,Graduate,Widowed,Rented,59,7,7,13,4,0,Approved
+Male,Yes,Yes,127648,Pensioner,Higher Education,Single,With Parents,22,11,7,16,7,1,Approved
+Female,Yes,Yes,1500248,Pensioner,Graduate,Married,With Parents,44,13,5,6,2,2,Approved
+Male,Yes,Yes,1748248,Student,High School,Divorced,With Parents,54,19,3,6,7,5,Approved
+Male,Yes,Yes,291251,Businessman,High School,Single,With Parents,33,10,3,17,3,5,Rejected
+Male,No,No,1329925,Student,Post Graduate,Married,With Parents,21,14,7,5,1,4,Approved
+Male,Yes,No,736011,Student,High School,Widowed,With Parents,23,0,2,9,4,3,Approved
+Female,Yes,No,179394,Businessman,Post Graduate,Single,Rented,36,9,1,14,5,0,Approved
+Male,No,Yes,1001426,Pensioner,High School,Divorced,With Parents,37,13,8,23,4,6,Approved
+Male,No,No,1789062,Pensioner,Higher Education,Single,House/Apartment,31,11,2,23,6,3,Approved
+Male,Yes,Yes,410845,Pensioner,High School,Married,With Parents,30,22,1,14,7,1,Approved
+Female,Yes,No,1018622,Student,Higher Education,Single,House/Apartment,30,32,8,6,2,2,Approved
+Female,No,Yes,1555556,Government Employee,Higher Education,Single,Rented,21,9,3,21,7,2,Approved
+Female,Yes,Yes,1102640,Government Employee,Higher Education,Married,House/Apartment,45,13,6,1,2,4,Approved
+Male,No,Yes,1141348,Pensioner,Higher Education,Widowed,House/Apartment,49,32,3,0,8,5,Rejected
+Female,No,Yes,747745,Businessman,Post Graduate,Divorced,Rented,56,34,2,3,5,3,Approved
+Male,No,No,923093,Government Employee,Graduate,Married,Rented,62,23,7,6,2,1,Approved
+Male,No,Yes,1150047,Pensioner,Higher Education,Single,House/Apartment,24,17,4,11,1,4,Approved
+Male,No,No,1684203,Pensioner,Graduate,Widowed,Rented,25,35,2,8,7,0,Approved
+Female,Yes,Yes,1943938,Student,High School,Divorced,House/Apartment,23,33,3,20,0,1,Approved
+Male,No,Yes,562112,Government Employee,Higher Education,Widowed,With Parents,27,22,1,6,6,4,Approved
+Female,No,No,1622022,Businessman,Graduate,Widowed,Rented,34,11,4,3,3,4,Rejected
+Male,No,Yes,506891,Businessman,Graduate,Single,With Parents,28,3,4,5,5,5,Rejected
+Female,Yes,Yes,108658,Government Employee,Higher Education,Married,With Parents,57,31,6,11,8,6,Rejected
+Male,No,Yes,706919,Government Employee,Post Graduate,Divorced,With Parents,34,6,8,8,0,1,Approved
+Male,Yes,No,556706,Student,Graduate,Married,Rented,51,23,1,1,4,2,Approved
+Male,Yes,No,586489,Pensioner,High School,Divorced,House/Apartment,53,6,5,8,6,1,Approved
+Male,No,No,1206372,Working,Higher Education,Single,House/Apartment,36,1,2,22,4,3,Approved
+Female,No,No,149374,Working,Post Graduate,Widowed,With Parents,60,9,2,8,7,4,Rejected
+Female,Yes,No,410569,Pensioner,Higher Education,Married,House/Apartment,65,5,4,3,3,6,Rejected
+Male,Yes,Yes,1608042,Student,Higher Education,Single,With Parents,37,5,1,6,5,6,Approved
+Male,No,No,1380686,Government Employee,Graduate,Widowed,With Parents,51,7,6,13,8,3,Approved
+Female,Yes,No,1543405,Student,Graduate,Widowed,House/Apartment,56,10,1,3,1,2,Approved
+Female,Yes,Yes,1557607,Pensioner,High School,Married,Rented,26,30,5,13,1,6,Approved
+Male,Yes,No,1158322,Working,Graduate,Single,Rented,43,5,8,3,5,4,Rejected
+Female,Yes,Yes,875439,Working,High School,Divorced,House/Apartment,64,17,1,6,0,6,Approved
+Female,No,Yes,300921,Government Employee,Graduate,Divorced,With Parents,26,21,2,24,8,6,Rejected
+Female,Yes,Yes,1532867,Student,Post Graduate,Divorced,Rented,56,22,7,7,7,6,Approved
+Male,No,No,967690,Government Employee,Higher Education,Single,With Parents,52,29,3,17,7,2,Approved
+Male,Yes,No,957706,Government Employee,Graduate,Widowed,House/Apartment,25,2,6,0,6,0,Rejected
+Male,Yes,Yes,1622003,Pensioner,Higher Education,Married,Rented,59,22,4,15,0,4,Approved
+Male,No,Yes,494141,Student,Higher Education,Single,Rented,54,12,3,15,8,1,Approved
+Female,Yes,Yes,223303,Government Employee,High School,Divorced,House/Apartment,21,5,1,15,6,4,Rejected
+Male,Yes,Yes,264937,Student,Post Graduate,Divorced,With Parents,64,17,5,9,4,4,Rejected
+Female,No,Yes,1574532,Pensioner,Post Graduate,Divorced,With Parents,31,15,8,1,0,4,Approved
+Female,Yes,Yes,377167,Student,High School,Widowed,With Parents,22,14,3,24,7,4,Rejected
+Female,Yes,No,587295,Pensioner,Graduate,Widowed,With Parents,48,28,4,0,6,3,Approved
+Female,Yes,No,111812,Businessman,High School,Divorced,House/Apartment,56,7,4,5,3,5,Rejected
+Male,Yes,No,1684645,Working,Graduate,Married,With Parents,22,30,7,5,2,3,Approved
+Female,Yes,No,470623,Pensioner,Post Graduate,Divorced,House/Apartment,47,3,4,11,2,4,Approved
+Female,No,Yes,1702699,Working,High School,Divorced,House/Apartment,26,6,1,1,7,2,Approved
+Male,No,No,981331,Student,Post Graduate,Single,House/Apartment,53,22,2,11,6,6,Approved
+Female,Yes,No,1610399,Businessman,Graduate,Single,House/Apartment,60,7,8,9,2,3,Approved
+Male,No,No,202310,Government Employee,Post Graduate,Single,With Parents,37,34,8,14,6,5,Rejected
+Male,Yes,No,1633422,Working,Post Graduate,Widowed,House/Apartment,31,3,6,23,5,6,Approved
+Male,Yes,No,874142,Businessman,High School,Widowed,With Parents,39,11,1,11,1,2,Approved
+Female,No,Yes,1455132,Working,Higher Education,Married,With Parents,24,21,7,0,3,0,Approved
+Female,Yes,No,1857106,Businessman,Higher Education,Married,House/Apartment,31,21,7,6,5,2,Approved
+Female,No,Yes,390588,Government Employee,Higher Education,Married,House/Apartment,62,29,6,10,7,3,Approved
+Female,No,No,1461977,Government Employee,Higher Education,Married,With Parents,46,13,1,9,6,2,Approved
+Female,Yes,No,345183,Pensioner,Higher Education,Divorced,With Parents,61,13,6,8,6,1,Approved
+Male,No,Yes,940480,Student,Post Graduate,Divorced,House/Apartment,24,4,7,5,7,5,Rejected
+Female,No,Yes,1808486,Student,High School,Widowed,House/Apartment,29,33,3,19,4,1,Approved
+Male,Yes,No,1225929,Working,Graduate,Married,With Parents,21,1,2,4,4,5,Rejected
+Male,Yes,Yes,407190,Working,High School,Married,With Parents,35,0,1,24,0,2,Approved
+Male,No,Yes,591510,Government Employee,High School,Single,House/Apartment,23,24,3,8,8,3,Approved
+Male,Yes,Yes,1816144,Pensioner,Graduate,Widowed,With Parents,58,10,6,0,7,6,Rejected
+Male,No,No,176774,Student,Post Graduate,Married,With Parents,24,18,3,20,4,5,Rejected
+Male,Yes,No,285029,Working,High School,Married,House/Apartment,29,16,2,3,4,5,Rejected
+Female,Yes,Yes,480220,Pensioner,Graduate,Widowed,House/Apartment,50,32,4,13,4,0,Approved
+Female,Yes,No,1098828,Businessman,Higher Education,Widowed,With Parents,48,30,1,7,7,5,Approved
+Male,No,No,633237,Businessman,High School,Single,With Parents,42,26,7,21,4,2,Approved
+Male,No,Yes,1269491,Working,High School,Widowed,House/Apartment,51,27,2,17,5,2,Approved
+Male,Yes,No,190537,Pensioner,High School,Widowed,With Parents,27,23,1,19,2,6,Approved
+Male,No,Yes,327546,Businessman,High School,Widowed,With Parents,46,8,1,18,7,2,Approved
+Female,Yes,Yes,1961512,Student,High School,Single,Rented,36,34,4,3,3,6,Rejected
+Female,Yes,No,1153811,Working,High School,Widowed,House/Apartment,27,28,6,20,8,4,Approved
+Female,Yes,No,743594,Pensioner,Post Graduate,Divorced,With Parents,50,11,1,15,6,3,Approved
+Female,Yes,No,614359,Government Employee,High School,Single,Rented,40,34,3,13,1,0,Approved
+Female,Yes,Yes,828898,Student,High School,Single,With Parents,57,5,6,13,4,6,Approved
+Female,Yes,Yes,1550047,Businessman,High School,Divorced,Rented,38,9,3,23,2,6,Approved
+Female,No,No,616268,Government Employee,Higher Education,Divorced,House/Apartment,36,20,4,4,1,2,Approved
+Female,No,No,640012,Working,Higher Education,Widowed,House/Apartment,42,20,8,18,2,0,Approved
+Male,Yes,No,999852,Businessman,Higher Education,Single,With Parents,59,9,5,6,2,2,Approved
+Male,No,No,1603599,Government Employee,Post Graduate,Married,With Parents,26,2,4,17,3,2,Approved
+Female,No,No,1154929,Pensioner,Graduate,Married,With Parents,31,27,2,15,4,1,Approved
+Male,No,No,1620340,Businessman,Post Graduate,Married,Rented,26,2,4,19,8,4,Rejected
+Female,No,Yes,793881,Businessman,Higher Education,Divorced,House/Apartment,58,16,1,3,2,6,Approved
+Male,No,No,1557825,Businessman,Post Graduate,Widowed,Rented,30,3,6,1,5,1,Approved
+Female,No,No,1510417,Student,Graduate,Single,Rented,50,10,7,24,3,4,Approved
+Male,No,No,1847684,Government Employee,Post Graduate,Divorced,With Parents,55,29,7,8,3,6,Approved
+Female,Yes,No,924581,Student,Higher Education,Single,With Parents,21,9,1,2,1,6,Approved
+Female,Yes,Yes,440159,Pensioner,High School,Married,With Parents,25,20,1,20,3,4,Approved
+Female,No,Yes,1406042,Businessman,Post Graduate,Widowed,With Parents,31,30,1,2,5,4,Rejected
+Female,No,No,204326,Government Employee,Higher Education,Divorced,House/Apartment,43,14,6,18,2,1,Approved
+Female,No,Yes,541527,Businessman,Graduate,Widowed,With Parents,34,0,7,2,5,0,Rejected
+Male,No,Yes,463615,Student,Post Graduate,Married,House/Apartment,50,25,1,21,0,0,Approved
+Female,Yes,No,134554,Working,High School,Widowed,Rented,32,15,6,5,3,0,Rejected
+Female,Yes,Yes,1448407,Student,Higher Education,Divorced,Rented,33,35,7,9,8,1,Approved
+Female,Yes,No,1310734,Pensioner,High School,Divorced,With Parents,30,1,6,13,4,0,Approved
+Male,Yes,No,599584,Student,Post Graduate,Divorced,House/Apartment,49,8,4,1,0,5,Approved
+Female,No,No,1706753,Government Employee,Higher Education,Widowed,With Parents,60,20,7,22,1,2,Approved
+Male,No,No,101460,Working,High School,Divorced,House/Apartment,55,9,4,17,0,5,Approved
+Male,No,Yes,922184,Government Employee,High School,Married,Rented,64,11,7,12,5,5,Approved
+Male,No,Yes,1982572,Businessman,Post Graduate,Widowed,House/Apartment,47,1,6,8,3,0,Approved
+Female,Yes,No,934995,Student,High School,Single,Rented,57,12,6,9,8,3,Approved
+Male,Yes,No,1067687,Businessman,High School,Divorced,Rented,29,16,1,3,8,2,Approved
+Male,Yes,No,1357658,Government Employee,High School,Divorced,House/Apartment,37,20,3,1,4,3,Approved
+Male,No,Yes,1484737,Pensioner,Graduate,Single,With Parents,62,7,4,12,3,6,Approved
+Female,Yes,Yes,888060,Student,Graduate,Divorced,With Parents,53,9,1,2,3,6,Rejected
+Male,Yes,Yes,1519972,Student,Post Graduate,Divorced,House/Apartment,25,18,1,7,4,4,Approved
+Male,No,No,828332,Working,Higher Education,Married,Rented,27,19,4,19,1,3,Approved
+Male,Yes,No,1397682,Government Employee,Graduate,Married,With Parents,63,23,2,10,3,1,Approved
+Male,Yes,No,197458,Student,High School,Divorced,With Parents,22,12,3,12,7,0,Approved
+Male,No,No,1452279,Working,Graduate,Widowed,Rented,61,14,7,16,3,6,Approved
+Female,No,Yes,1174665,Government Employee,Higher Education,Widowed,Rented,58,32,4,13,4,6,Approved
+Female,No,No,639854,Pensioner,Higher Education,Divorced,With Parents,34,33,3,15,7,4,Approved
+Male,Yes,No,1008634,Student,Higher Education,Single,Rented,34,32,7,11,5,5,Approved
+Female,No,No,943658,Pensioner,High School,Married,House/Apartment,34,18,2,23,4,5,Approved
+Female,Yes,No,683798,Businessman,Higher Education,Widowed,House/Apartment,34,0,7,5,0,1,Approved
+Male,No,No,796524,Government Employee,Higher Education,Single,Rented,48,27,7,6,4,3,Approved
+Male,Yes,No,863359,Government Employee,High School,Single,House/Apartment,27,12,4,6,8,0,Approved
+Male,Yes,No,1402370,Student,Post Graduate,Divorced,With Parents,25,24,2,24,2,4,Approved
+Female,Yes,No,1054585,Student,Graduate,Married,With Parents,57,17,1,10,3,2,Approved
+Female,Yes,No,1585975,Pensioner,Graduate,Widowed,With Parents,62,9,8,11,7,6,Approved
+Female,Yes,No,342083,Pensioner,High School,Divorced,House/Apartment,24,31,2,20,1,2,Approved
+Male,No,Yes,1092809,Government Employee,Post Graduate,Married,With Parents,23,9,3,6,5,5,Approved
+Female,No,Yes,1554123,Businessman,High School,Single,Rented,39,7,4,23,6,1,Approved
+Male,No,Yes,922135,Working,Post Graduate,Married,House/Apartment,65,26,3,3,4,2,Approved
+Male,No,Yes,433483,Businessman,Post Graduate,Single,Rented,36,10,8,4,1,3,Approved
+Female,No,No,1885041,Pensioner,High School,Divorced,Rented,24,6,5,19,8,4,Approved
+Male,No,Yes,732155,Working,Post Graduate,Divorced,House/Apartment,41,13,1,14,4,6,Approved
+Male,Yes,No,1085251,Government Employee,High School,Married,House/Apartment,50,29,1,1,0,1,Approved
+Male,No,Yes,200159,Government Employee,High School,Married,House/Apartment,64,7,8,0,4,1,Rejected
+Male,No,No,343319,Pensioner,High School,Divorced,With Parents,61,3,4,15,8,0,Approved
+Female,No,No,1027376,Student,Post Graduate,Widowed,House/Apartment,27,30,1,15,8,5,Approved
+Male,Yes,No,1066603,Government Employee,Graduate,Divorced,With Parents,32,21,8,19,1,4,Approved
+Female,No,Yes,1119846,Businessman,Post Graduate,Married,With Parents,21,11,2,9,3,2,Approved
+Female,No,Yes,1062961,Government Employee,High School,Widowed,Rented,35,2,5,11,1,5,Approved
+Male,Yes,No,261108,Working,High School,Divorced,Rented,49,10,8,1,0,6,Rejected
+Male,Yes,Yes,1390421,Working,High School,Widowed,With Parents,38,35,1,14,6,5,Approved
+Male,Yes,Yes,1785590,Businessman,Higher Education,Divorced,With Parents,59,16,6,13,7,5,Approved
+Female,Yes,Yes,479101,Businessman,Higher Education,Divorced,House/Apartment,23,34,2,7,8,4,Approved
+Female,No,No,480295,Pensioner,High School,Divorced,Rented,21,3,2,16,1,6,Approved
+Female,Yes,Yes,715055,Government Employee,Post Graduate,Divorced,With Parents,36,5,2,2,0,3,Approved
+Female,No,Yes,356772,Working,Graduate,Married,House/Apartment,34,12,1,3,7,6,Rejected
+Male,Yes,No,1260037,Pensioner,Graduate,Widowed,Rented,65,10,1,11,8,2,Approved
+Female,Yes,No,1704768,Pensioner,Post Graduate,Divorced,With Parents,51,28,1,14,7,5,Approved
+Male,No,No,1308097,Pensioner,Higher Education,Married,With Parents,61,24,4,17,1,5,Approved
+Female,No,No,125655,Government Employee,High School,Single,House/Apartment,27,20,1,15,7,5,Rejected
+Female,Yes,Yes,707978,Pensioner,Graduate,Widowed,With Parents,39,32,7,22,2,1,Approved
+Female,No,No,542763,Pensioner,Higher Education,Single,House/Apartment,34,12,4,15,8,0,Approved
